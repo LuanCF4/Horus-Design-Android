@@ -1,89 +1,44 @@
-<p align="center">
-  <img src="imagens/horus-design.png" width="100%" alt="Hórus Design · Fotografia, pintura e vetores para Android">
-</p>
+# Hórus Design
 
-O **Hórus Design** é um editor de imagens em camadas para Android. Você pode começar com uma fotografia, recortar o assunto com uma máscara, desenhar formas por trás dele e encaixar o título em uma curva. A foto, o desenho e o texto continuam separados, prontos para a próxima alteração.
+**Fotografia, ilustração e design em camadas no Android**
 
-<p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.6/Horus-Design-1.0.6.apk"><img src="imagens/baixar.png" width="236" alt="Baixar APK 1.0.6"></a>
-</p>
-<p align="center">Android 10 ou superior · 4,75 MB · Versão de testes</p>
-<p align="center"><a href="#instalar">Como instalar</a> · <a href="#galeria">Galeria</a> · <a href="#formatos">Formatos</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Versões</a></p>
+[![Projeto Fuji no editor Hórus Design](imagens/fuji.png)](imagens/fuji.png)
 
-## Um projeto, três maneiras de trabalhar
+[**Baixar o APK 1.0.6**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.6/Horus-Design-1.0.6.apk) · [Instalação](#instalar) · [Formatos](#formatos) · [Histórico de versões](https://github.com/LuanCF4/Horus-Design-Android/releases)
 
-[![Formas geométricas em vermelho, amarelo, azul e turquesa no Hórus com o menu de seleção aberto](imagens/estudo-de-cor.png)](imagens/estudo-de-cor.png)
+Abra uma foto ou comece com uma tela em branco. No Hórus, você pode recortar elementos com máscaras, pintar com pincéis e desenhar curvas com a Caneta Bézier no mesmo documento. Organize as partes da composição em camadas para fazer mudanças pontuais, como trocar o céu de uma ilustração mantendo o primeiro plano intacto.
 
-No **Celular**, as ferramentas ficam perto do polegar e as camadas podem flutuar sobre a tela. No **Tablet**, abra os painéis ao lado da imagem. No **Desktop**, use menus, atalhos e janelas móveis com teclado e mouse. São três layouts do aplicativo Android. Você pode trocar entre eles em **Configurações → Interface**.
+## Por dentro do editor
 
-| Desenhe sobre a foto | Ajuste a cor com precisão |
+### Desktop · Organize a ilustração
+
+No projeto **Fuji**, a montanha, o lago e o veleiro estão em camadas diferentes. A coluna da direita mostra a ordem da composição. Selecione a montanha e abra **Filtros** para experimentar um ajuste só nessa camada. Os atalhos ficam ao lado dos comandos.
+
+[![Menu Filtros aberto sobre a ilustração Fuji, com a montanha selecionada](imagens/filtros.png)](imagens/filtros.png)
+
+### Tablet · Pinte sem perder a composição de vista
+
+| [![Flores sobre folhagens no projeto Jardim](imagens/jardim.png)](imagens/jardim.png) | [![Paleta flutuante de pintura do Hórus](imagens/ferramentas.png)](imagens/ferramentas.png) |
 | :---: | :---: |
-| [![Arara escarlate com o painel de formas](imagens/arara.png)](imagens/arara.png) | [![Círculo cromático e histograma no Camera Raw](imagens/camera-raw.png)](imagens/camera-raw.png) |
-| Crie uma forma e edite os nós para acertar o contorno. | Compare a luz e os tons antes de aplicar o ajuste. |
+| **Jardim** tem três camadas. Selecione a folhagem para trabalhar atrás das flores. | Em **Todas**, escolha Pincel, Lápis ou Degradê. A paleta abre sobre o canto da imagem. |
 
-**Para continuar amanhã**, salve em **`.horus`**. Um único arquivo reúne as camadas, os textos editáveis, os vetores, as páginas e as fontes que você escolher incluir. Para postar a arte, exporte uma cópia em PNG, JPEG ou WebP.
-
-<a id="galeria"></a>
-## Galeria
-
-### 01 · Uma capa no celular
-
-Comece pela paisagem, abra as ferramentas vetoriais e acrescente uma chamada. Para reaproveitar a mesma tipografia em outras partes do projeto, selecione um trecho e salve o estilo.
+### Celular · Trabalhe no cartaz Órbita
 
 <p align="center">
-  <a href="imagens/camadas.png"><img width="31%" src="imagens/camadas.png" alt="Paisagem com camadas flutuantes de céu e relevo"></a>
-  <a href="imagens/celular.png"><img width="31%" src="imagens/celular.png" alt="Catálogo de ferramentas vetoriais no celular"></a>
-  <a href="imagens/texto.png"><img width="31%" src="imagens/texto.png" alt="Edição de trechos do título e da legenda na capa"></a>
+  <a href="imagens/orbita.png"><img src="imagens/orbita.png" width="32%" alt="Cartaz vertical Órbita em tela de edição"></a>
+  <a href="imagens/camadas.png"><img src="imagens/camadas.png" width="32%" alt="Cinco camadas do cartaz com o planeta selecionado"></a>
+  <a href="imagens/efeitos.png"><img src="imagens/efeitos.png" width="32%" alt="Opções de Cor e Luz na aba Filtros"></a>
 </p>
 
-### 02 · Recortes e variações no tablet
+Toque no ícone de camadas no alto da tela e selecione **Saturno**. Abra **Filtros → Cor & Luz** para ajustar o planeta. Os anéis, o fundo e o título estão em camadas separadas e mantêm suas cores.
 
-Escolha o contorno com **Laço**, **Varinha mágica** ou **Seleção rápida**. Com a seleção ativa, crie uma máscara para esconder o fundo e retocar a borda depois. Em **Composições**, salve combinações de camadas visíveis para comparar versões sem duplicar o projeto.
+[Ver o painel de Curvas RGB com o histograma do planeta](imagens/curvas.png)
 
-| Seleção e recorte | Variações de fundo |
-| :---: | :---: |
-| [![Painel de seleção e ferramentas de recorte](imagens/selecao.png)](imagens/selecao.png) | [![Arara com as opções fundo claro, sem fundo e azul profundo](imagens/composicoes.png)](imagens/composicoes.png) |
+### Exporte o projeto ou a imagem
 
-Use **Liquid Glass** para ver as cores da imagem sob os painéis ou **Minimalista** para trabalhar com superfícies opacas. [Ver Seleção no tema Minimalista](imagens/minimalista.png).
+Escolha **.horus** para continuar editando em outro aparelho. Para compartilhar a arte pronta, escolha PNG, JPEG ou WebP.
 
-### 03 · Cor, luz e pintura
-
-O **Camera Raw** exibe o histograma junto da prévia. Ajuste luz, curvas e canais de cor, depois divida a imagem para conferir o antes e o depois. Na pintura, experimente o traço no painel do pincel antes de tocar na camada.
-
-| Camera Raw · amostra DNG de 12 bits | Pincel · teste de pressão |
-| :---: | :---: |
-| [![Histograma e controles de exposição, contraste e sombras](imagens/camera-raw.png)](imagens/camera-raw.png) | [![Painel do pincel com teste de traço e pressão](imagens/pincel.png)](imagens/pincel.png) |
-
-Para repetir um tratamento em outra foto, guarde uma predefinição. Também é possível combinar ajustes e filtros em **Smart FX**, aplicar LUTs e usar degradês importados em mapas de gradiente.
-
-### 04 · Vetores e tipografia dentro do projeto
-
-Aqui, a camada **Sol** de um PSD foi aberta como forma. Os pontos azuis permitem ajustar seu contorno. A caneta Bézier, as formas prontas e o editor de nós trabalham junto das camadas de imagem.
-
-[![Edição dos nós do sol no projeto Dunas importado de um PSD](imagens/vetor.png)](imagens/vetor.png)
-
-No projeto **Dunas**, o sol e as montanhas são formas editáveis. A curva acima da paisagem guia o título. Arraste as alças para mudar o arco e o texto acompanha o desenho.
-
-[![Projeto Dunas no layout Desktop, com o título Hórus sobre uma curva editável](imagens/tipografia.png)](imagens/tipografia.png)
-
-<details>
-<summary><strong>Ver a biblioteca de formas, o conta-gotas e as fontes</strong></summary>
-
-<p align="center">
-  <a href="imagens/formas.png"><img width="31%" src="imagens/formas.png" alt="Quadrado, círculo, estrela e outras formas"></a>
-  <a href="imagens/conta-gotas.png"><img width="31%" src="imagens/conta-gotas.png" alt="Conta-gotas com lupa de pixels e valor hexadecimal"></a>
-  <a href="imagens/fontes.png"><img width="31%" src="imagens/fontes.png" alt="Biblioteca de fontes com prévia do texto"></a>
-</p>
-
-</details>
-
-### 05 · Seu espaço de trabalho
-
-No estúdio de **plugins**, monte páginas com ícones, botões e ações, teste a disposição nos três layouts e revise os acessos de cada módulo. Na hora de entregar, escolha entre guardar as camadas, enviar o projeto com fontes ou exportar a imagem final.
-
-| Simulador de plugins | Exportação |
-| :---: | :---: |
-| [![Prévia de um plugin com ações de desenho no tablet](imagens/plugins.png)](imagens/plugins.png) | [![Painel de exportação com formatos de imagem e projeto](imagens/exportar.png)](imagens/exportar.png) |
+[![Painel Exportar com o projeto Jardim no Tablet](imagens/exportar.png)](imagens/exportar.png)
 
 <a id="formatos"></a>
 ## Qual formato usar?
@@ -133,4 +88,4 @@ ba2844ede07a6634bb0b7b384d1002522a368ea26e668b27fe9d4d6c7aa953c2
 
 **Hórus Design** · Criado por Luan Cruz Fernandes · [Notas da versão](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.6)
 
-<sub>Capturas de desenvolvimento da interface Android em Robolectric. A posição de alguns controles varia entre versões. Os projetos de demonstração ilustram o uso do editor e não acompanham a instalação. Imagem da arara por hadiaaltaf, [Flying Parrot](https://purepng.com/photo/29583/animals-flying-parrot), CC0.</sub>
+<sub>Capturas diretas do APK 1.0.6 no emulador Android 10 (ARM64). Fuji, Jardim e Órbita foram criados para esta galeria e não acompanham a instalação. Clique nas imagens para ver os detalhes em tamanho original.</sub>
