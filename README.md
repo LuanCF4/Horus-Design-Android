@@ -1,96 +1,98 @@
 <p align="center">
-  <img src="imagens/horus-design.png" width="100%" alt="Hórus Design · Fotografia, pintura e vetores para Android">
+  <img src="images/horus-design.png" width="100%" alt="Hórus Design Beta · Android image editor for photography, painting and vector art">
 </p>
 
-O **Hórus Design** é um editor de imagens em camadas para Android. Você pode começar com uma fotografia, recortar o assunto com uma máscara, desenhar formas por trás dele e encaixar o título em uma curva. A foto, o desenho e o texto continuam separados, prontos para a próxima alteração.
+**Hórus Design Beta** is a layer-based image editor for Android. Start with a photograph, use a mask to cut out the subject, draw shapes behind it and set a title along a curve. Keep each element on its own layer so you can change the background without redoing the lettering.
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.6/Horus-Design-1.0.6.apk"><img src="imagens/baixar.png" width="236" alt="Baixar APK 1.0.6"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.1/Horus-Design-1.0.7-beta.1.apk"><img src="images/download.png" width="285" alt="Download Hórus Design 1.0.7 Beta 1 APK"></a>
 </p>
-<p align="center">Android 10 ou superior · 4,76 MB · Versão de testes</p>
-<p align="center"><a href="#instalar">Como instalar</a> · <a href="#galeria">Galeria</a> · <a href="#formatos">Formatos</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Versões</a></p>
+<p align="center">Android 10 or later · 4.76 MB · Public beta · 1.0.7-beta.1</p>
+<p align="center"><a href="#install">Installation</a> · <a href="#gallery">Gallery</a> · <a href="#formats">File formats</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Releases</a></p>
 
-<a id="galeria"></a>
-## Por dentro do editor
+> **Before you try the beta**, back up important projects as `.horus` files. Features and file compatibility may change between builds.
 
-[![Projeto Fuji no editor Hórus Design](imagens/fuji.png)](imagens/fuji.png)
+<a id="gallery"></a>
+## Inside the editor
 
-### Desktop · Organize a ilustração
+[![Mount Fuji at sunrise with six layers in the Desktop layout](images/fuji.png)](images/fuji.png)
 
-No projeto **Fuji**, a montanha, o lago e o veleiro estão em camadas diferentes. A coluna da direita mostra a ordem da composição. Selecione a montanha e abra **Filtros** para experimentar um ajuste só nessa camada. Os atalhos ficam ao lado dos comandos.
+### Desktop · Build an illustration in layers
 
-[![Menu Filtros aberto sobre a ilustração Fuji, com a montanha selecionada](imagens/filtros.png)](imagens/filtros.png)
+In **Fuji**, the mountain, lake and sailboat each have their own layer. Select **Mountain** in the right panel and open **Filters** to adjust the mountain without changing the water. The menu shows keyboard shortcuts next to the commands.
 
-### Tablet · Pinte sem perder a composição de vista
+[![The Filters menu with Mountain selected](images/filters.png)](images/filters.png)
 
-| [![Flores sobre folhagens no projeto Jardim](imagens/jardim.png)](imagens/jardim.png) | [![Paleta flutuante de pintura do Hórus](imagens/ferramentas.png)](imagens/ferramentas.png) |
+### Tablet · Paint behind the flowers
+
+| [![Bright flowers and green leaves in the Garden project](images/garden.png)](images/garden.png) | [![Floating painting tools in the Tablet layout](images/tools.png)](images/tools.png) |
 | :---: | :---: |
-| **Jardim** tem três camadas. Selecione a folhagem para trabalhar atrás das flores. | Em **Todas**, escolha Pincel, Lápis ou Degradê. A paleta abre sobre o canto da imagem. |
+| Select **Leaves** to work behind the flowers. | Open **All** to switch between the brush, pencil and gradient tools. |
 
-### Celular · Trabalhe no cartaz Órbita
+### Phone · Design a poster
 
 <p align="center">
-  <a href="imagens/orbita.png"><img src="imagens/orbita.png" width="32%" alt="Cartaz vertical Órbita em tela de edição"></a>
-  <a href="imagens/camadas.png"><img src="imagens/camadas.png" width="32%" alt="Cinco camadas do cartaz com o planeta selecionado"></a>
-  <a href="imagens/efeitos.png"><img src="imagens/efeitos.png" width="32%" alt="Opções de Cor e Luz na aba Filtros"></a>
+  <a href="images/orbit.png"><img src="images/orbit.png" width="32%" alt="Orbit music festival poster in the phone layout"></a>
+  <a href="images/layers.png"><img src="images/layers.png" width="32%" alt="Five floating layer thumbnails with Saturn selected"></a>
+  <a href="images/effects.png"><img src="images/effects.png" width="32%" alt="Color and light adjustments in the Filters panel"></a>
 </p>
 
-Toque no ícone de camadas no alto da tela e selecione **Saturno**. Abra **Filtros → Cor & Luz** para ajustar o planeta. Os anéis, o fundo e o título estão em camadas separadas e mantêm suas cores.
+Tap the layers icon at the top of the screen and select **Saturn**. Open **Filters → Color & Light** to adjust the planet. The rings, background and lettering keep their original colors.
 
-[Ver o painel de Curvas RGB com o histograma do planeta](imagens/curvas.png)
+[See the RGB curves panel and the planet’s histogram](images/curves.png)
 
-### Exporte o projeto ou a imagem
+### Save your work or share a finished image
 
-Escolha **.horus** para continuar editando em outro aparelho. Para compartilhar a arte pronta, escolha PNG, JPEG ou WebP.
+Choose **.horus** to keep editing on another device. To share a finished image, export a PNG, JPEG or WebP file.
 
-[![Painel Exportar com o projeto Jardim no Tablet](imagens/exportar.png)](imagens/exportar.png)
+[![Export options for the Garden project](images/export.png)](images/export.png)
 
-<a id="formatos"></a>
-## Qual formato usar?
+<a id="formats"></a>
+## File formats
 
-| Objetivo | Formato |
+| What you want to do | Format |
 | --- | --- |
-| Continuar a edição ou transferir o projeto completo | **.horus** com as páginas, as camadas e os materiais selecionados |
-| Trabalhar com outro editor de camadas | **PSD**. Confira o relatório de compatibilidade ao abrir e exportar. |
-| Usar uma ilustração vetorial | **SVG** |
-| Revelar uma foto em formato bruto | **DNG** com dados Bayer compatíveis |
-| Publicar uma imagem | **PNG** para transparência, **JPEG** para fotos ou **WebP** para arquivos menores. Há também **TIFF** e **BMP**. |
+| Keep editing or transfer the project | **.horus** preserves pages, layers and the fonts you choose to include. |
+| Work with another layer-based editor | **PSD**. Check the compatibility report when opening or exporting a file. |
+| Use vector artwork | **SVG** |
+| Develop a raw photograph | **DNG** with supported Bayer data |
+| Share a finished image | **PNG** for transparency, **JPEG** for photos or **WebP** for smaller files. **TIFF** and **BMP** are also available. |
 
-> Guarde uma cópia em `.horus` antes de exportar. Alguns efeitos, fontes e objetos de PSD podem ser adaptados ou convertidos em pixels. O suporte a DNG varia conforme a codificação do arquivo.
+Some PSD effects, fonts and objects may change or be rasterized. Keep an editable `.horus` copy before exporting.
 
-<a id="instalar"></a>
-## Instalar no Android
+<a id="install"></a>
+## Install on Android
 
-1. [Baixe o arquivo **Horus-Design-1.0.6.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.6/Horus-Design-1.0.6.apk) no aparelho.
-2. Abra o APK em **Downloads**. Se o Android pedir autorização, permita a instalação por esse aplicativo de origem e confirme. Você pode retirar essa permissão depois.
-3. Escolha o estilo e o layout. Use **Abrir arquivo** para começar com uma foto ou **Novo Projeto** para criar uma tela em branco.
+1. [Download **Horus-Design-1.0.7-beta.1.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.1/Horus-Design-1.0.7-beta.1.apk) on your device.
+2. Open the APK from **Downloads**. If prompted, allow the app you used to open the file to install apps. You can revoke that permission afterward.
+3. Follow the [welcome tour](images/welcome.png) to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
 
-**Atualizando da versão 1.0.5?** Este APK mantém o identificador e a assinatura de testes da edição anterior. Guarde uma cópia dos projetos importantes e instale por cima da versão existente. Desinstalar pode apagar dados locais.
+**Updating from 1.0.6?** Back up your projects and install the beta over your existing app. Both builds use the same Android package and signing certificate. Uninstalling may erase local projects.
 
-A edição direta permite navegar pelas pastas do dispositivo e pode solicitar acesso amplo aos arquivos. Você também pode escolher arquivos pelo seletor do Android.
+The built-in browser may request broad file access to browse device folders. You can also select files through Android’s file picker.
 
 <details>
-<summary><strong>Dados técnicos e verificação do download</strong></summary>
+<summary><strong>Build details and download verification</strong></summary>
 
-| Item | Valor |
+| Item | Details |
 | --- | --- |
-| Versão | 1.0.6 · código 180 · instalação direta de testes |
-| Sistema | Android 10 ou superior |
-| Arquiteturas | ARM 32 e 64 bits, x86 e x86_64 |
-| Identificador | `studio.lume.editor` |
-| Tamanho | 4.755.000 bytes |
-| Idiomas | Português, inglês, espanhol, francês, alemão, japonês e chinês simplificado |
+| Version | 1.0.7-beta.1 · build 181 |
+| System | Android 10 or later |
+| Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
+| Android package | `studio.lume.editor` |
+| File size | 4,755,264 bytes |
+| Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-SHA-256 do APK
+APK SHA-256
 
 ```text
-ba2844ede07a6634bb0b7b384d1002522a368ea26e668b27fe9d4d6c7aa953c2
+ccc450efa32450d7a6e7f1fbdffcdbba26946acd7a38eea30d91d7623db85014
 ```
 
 </details>
 
 ---
 
-**Hórus Design** · Criado por Luan Cruz Fernandes · [Notas da versão](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.6)
+**Hórus Design** · Created by Luan Cruz Fernandes · [Beta release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.1)
 
-<sub>Capturas diretas do APK 1.0.6 no emulador Android 10 (ARM64). Fuji, Jardim e Órbita foram criados para esta galeria e não acompanham a instalação. Clique nas imagens para ver os detalhes em tamanho original.</sub>
+<sub>Screenshots captured directly from Hórus Design 1.0.7 Beta 1 on an Android 10 ARM64 emulator. Fuji, Garden and Orbit were created for this gallery and are not bundled with the app. Select any screenshot to view it at full resolution.</sub>
