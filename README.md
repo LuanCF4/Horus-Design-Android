@@ -1,14 +1,19 @@
-# Hórus Design
+<p align="center">
+  <img src="imagens/horus-design.png" width="100%" alt="Hórus Design · Fotografia, pintura e vetores para Android">
+</p>
 
-**Fotografia, ilustração e design em camadas no Android**
+O **Hórus Design** é um editor de imagens em camadas para Android. Você pode começar com uma fotografia, recortar o assunto com uma máscara, desenhar formas por trás dele e encaixar o título em uma curva. A foto, o desenho e o texto continuam separados, prontos para a próxima alteração.
+
+<p align="center">
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.6/Horus-Design-1.0.6.apk"><img src="imagens/baixar.png" width="236" alt="Baixar APK 1.0.6"></a>
+</p>
+<p align="center">Android 10 ou superior · 4,76 MB · Versão de testes</p>
+<p align="center"><a href="#instalar">Como instalar</a> · <a href="#galeria">Galeria</a> · <a href="#formatos">Formatos</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Versões</a></p>
+
+<a id="galeria"></a>
+## Por dentro do editor
 
 [![Projeto Fuji no editor Hórus Design](imagens/fuji.png)](imagens/fuji.png)
-
-[**Baixar o APK 1.0.6**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.6/Horus-Design-1.0.6.apk) · [Instalação](#instalar) · [Formatos](#formatos) · [Histórico de versões](https://github.com/LuanCF4/Horus-Design-Android/releases)
-
-Abra uma foto ou comece com uma tela em branco. No Hórus, você pode recortar elementos com máscaras, pintar com pincéis e desenhar curvas com a Caneta Bézier no mesmo documento. Organize as partes da composição em camadas para fazer mudanças pontuais, como trocar o céu de uma ilustração mantendo o primeiro plano intacto.
-
-## Por dentro do editor
 
 ### Desktop · Organize a ilustração
 
