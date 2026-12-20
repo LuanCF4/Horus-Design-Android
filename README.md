@@ -2,29 +2,57 @@
   <img src="images/horus-design.png" width="100%" alt="Hórus Design Beta · Android image editor for photography, painting and vector art">
 </p>
 
-**Hórus Design Beta** is a layer-based image editor for Android. Start with a photograph, use a mask to cut out the subject, draw shapes behind it and set a title along a curve. Keep each element on its own layer so you can change the background without redoing the lettering.
+**Hórus Design Beta** is a layer-based image editor for Android. Cut out a subject with a mask, paint behind it, then add vector shapes and type. Keep everything in one editable project and switch between phone, tablet and desktop layouts.
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.3/Horus-Design-1.0.7-beta.3.apk"><img src="images/download.png" width="285" alt="Download Hórus Design 1.0.7 Beta 3 APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.8.3/Horus-Design-1.0.7-beta.8.3.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design 1.0.7 Beta 8.3 APK"></a>
 </p>
-<p align="center">Android 10 or later · 4.78 MB · Public beta · 1.0.7-beta.3</p>
-<p align="center"><a href="#install">Installation</a> · <a href="#gallery">Gallery</a> · <a href="#formats">File formats</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Releases</a></p>
+<p align="center">Android 10 or later · 4.97 MB · Build 197 · 1.0.7-beta.8.3</p>
+<p align="center"><a href="#new">What’s new</a> · <a href="#install">Installation</a> · <a href="#gallery">Gallery</a> · <a href="#formats">File formats</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Releases</a></p>
 
 > **Before you try the beta**, back up important projects as `.horus` files. Features and file compatibility may change between builds.
 
-### What’s new in Beta 3
+<a id="new"></a>
+## What’s new since Beta 3
 
-- **Painting** on phones and tablets now puts size and opacity along the bottom edge of the canvas. Tap a number to enter an exact value. The two sliders have no panel behind them.
-- **Transform** has four arrows. Tap to move one document pixel or hold to keep moving along one axis.
-- **Selection** opens a grid of actions for the current selection. Select by opacity or color, expand or shrink the boundary, cut, copy and paste.
-- **Glitch & FX** brings Digital Glitch together with four new effects. Try Block glitch, VHS tape, CRT monitor and Prism.
-- **Fonts** lets you search by family or style. Star a favorite to keep it at the top.
-- **Bevel & emboss** offers inner, centered and outer placement with adjustable softness.
+**Try a tool without changing your project.** Open the information icon beside the active tool and choose **Practice**. Use the sample to paint a mask, adjust a selection or move a corner. Choose **Return to tool** to pick up where you left off.
 
-Use **Feedback** in the app to prepare a bug report. You can review it before sharing. [Report an issue on GitHub](https://github.com/LuanCF4/Horus-Design-Android/issues).
+- **Painting and gestures.** Put up to eight tools on the radial menu. Switch between your last two tools, sample a color temporarily and keep separate size and opacity settings for each brush tool.
+- **Layers and selections.** Check whether you’re painting the image or its mask. Hold a layer thumbnail to reorder it, restore your last selection or refine its edge.
+- **Vectors and transforms.** Find shapes in one place and use a shared properties panel for paths and nodes. Choose a transform mode directly, move the pivot and use guides to align objects.
+- **Color and effects.** Adjust gradients on the canvas, star filters and compare changes. Identify Smart FX by their icons, reorder effects and copy a stack to another layer.
+- **Workspaces.** Choose a tool profile for illustration, compositing, graphic design or photography, or customize your own. Your saved shortcuts stay available.
+- **Files and language.** See a preview while a local `.horus` file opens and confirm which bundled fonts to install. New installations follow a supported device language. Updates keep your selection.
 
 <a id="gallery"></a>
-## Inside the editor
+## Learn a gesture, then use it in your project
+
+| [![Magic wand practice with two red flowers](images/beta83-flowers.png)](images/beta83-flowers.png) | [![Perspective practice with a frog photo and four corner handles](images/beta83-perspective.png)](images/beta83-perspective.png) |
+| :---: | :---: |
+| **Magic wand** · Tap one flower to select just the connected area. | **Transform** · Drag a corner to change the perspective. |
+
+### On a phone
+
+<p align="center">
+  <a href="images/beta83-brush.png"><img src="images/beta83-brush.png" width="32%" alt="Brush help and size and opacity sliders"></a>
+  <a href="images/beta83-wand.png"><img src="images/beta83-wand.png" width="32%" alt="Magic wand help for the Parrot layer"></a>
+  <a href="images/beta83-transform.png"><img src="images/beta83-transform.png" width="32%" alt="Transform handles, nudge arrows and the Apply button"></a>
+</p>
+
+Tap the information icon to see which layer the tool will change. In **Transform**, tap an arrow to move the layer by one document pixel. Hold it to keep moving and tap **Apply** to finish.
+
+### On a tablet
+
+[![Magic wand open beside a two-layer macaw project on a tablet](images/beta83-tablet.png)](images/beta83-tablet.png)
+
+Select the **Parrot** layer and tap **Practice** to [open the sample](images/beta83-practice.png). When you return to the editor, the bird and sky are still separate layers.
+
+<sub>English previews rendered from the Beta 8.3 Android views in UI tests with native graphics. Sample artwork includes <a href="https://purepng.com/photo/29583/animals-flying-parrot">Flying Parrot by hadiaaltaf</a> (CC0).</sub>
+
+<details>
+<summary><strong>Explore three sample projects from the original gallery</strong></summary>
+
+These English screenshots show the first public beta running on an Android 10 ARM64 emulator. Controls have changed since then. Fuji, Garden and Orbit were created for this gallery and are not bundled with the app.
 
 [![Mount Fuji at sunrise with six layers in the Desktop layout](images/fuji.png)](images/fuji.png)
 
@@ -58,13 +86,21 @@ Choose **.horus** to keep editing on another device. To share a finished image, 
 
 [![Export options for the Garden project](images/export.png)](images/export.png)
 
+</details>
+
+### Feedback
+
+Use **Feedback** in the app to review a report before sharing it. You can also [open an issue](https://github.com/LuanCF4/Horus-Design-Android/issues). Include the app version, device, Android version and steps to reproduce the issue. Please leave personal files and private details out of public reports.
+
+[Read the release notes and Moto G06 test results](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.8.3)
+
 <a id="formats"></a>
 ## File formats
 
 | What you want to do | Format |
 | --- | --- |
 | Keep editing or transfer the project | **.horus** preserves pages, layers and the fonts you choose to include. |
-| Work with another layer-based editor | **PSD**. Check the compatibility report when opening or exporting a file. |
+| Work with another layer-based editor | **PSD** · Check the compatibility report when opening or exporting a file. |
 | Use vector artwork | **SVG** |
 | Develop a raw photograph | **DNG** with supported Bayer data |
 | Share a finished image | **PNG** for transparency, **JPEG** for photos or **WebP** for smaller files. **TIFF** and **BMP** are also available. |
@@ -74,36 +110,34 @@ Some PSD effects, fonts and objects may change or be rasterized. Keep an editabl
 <a id="install"></a>
 ## Install on Android
 
-1. [Download **Horus-Design-1.0.7-beta.3.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.3/Horus-Design-1.0.7-beta.3.apk) on your device.
+1. [Download **Horus-Design-1.0.7-beta.8.3.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.8.3/Horus-Design-1.0.7-beta.8.3.apk) on your device.
 2. Open the APK from **Downloads**. If prompted, allow the app you used to open the file to install apps. You can revoke that permission afterward.
-3. Follow the [welcome tour](images/welcome.png) to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
+3. On first launch, follow the welcome tour to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
 
-**Updating from Beta 1 or 1.0.6?** Back up your projects and install the beta over your existing app. Both builds use the same Android package and signing certificate. Uninstalling may erase local projects.
+**Updating from the GitHub Beta 3?** Back up important projects as `.horus` files, open the new APK and select **Update**. Both versions use the same Android package and signing certificate. Uninstalling can erase local projects.
 
-The built-in browser may request broad file access to browse device folders. You can also select files through Android’s file picker.
+The built-in file browser may request broad file access to browse folders on your device.
 
 <details>
 <summary><strong>Build details and download verification</strong></summary>
 
 | Item | Details |
 | --- | --- |
-| Version | 1.0.7-beta.3 · build 183 |
+| Version | 1.0.7-beta.8.3 · build 197 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 4,775,264 bytes |
+| File size | 4,969,838 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
 APK SHA-256
 
 ```text
-304d8b32f642ae2f8f4df0da565be551452900c17f5c1ba66dbbf481535e6740
+fe36d36d1519e9cb282788e2fdf6c0e4047b2edfd78b8d583fdc7a30c93782fc
 ```
 
 </details>
 
 ---
 
-**Hórus Design** · Created by Luan Cruz Fernandes · [Beta release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.3)
-
-<sub>Screenshots captured directly from Hórus Design 1.0.7 Beta 1 on an Android 10 ARM64 emulator. Fuji, Garden and Orbit were created for this gallery and are not bundled with the app. Select any screenshot to view it at full resolution.</sub>
+**Hórus Design** · Created by Luan Cruz Fernandes · [Beta release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.8.3)
