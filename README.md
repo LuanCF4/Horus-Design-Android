@@ -2,97 +2,33 @@
   <img src="images/horus-design.png" width="100%" alt="Hórus Design Beta · Android image editor for photography, painting and vector art">
 </p>
 
-**Hórus Design Beta** is a layer-based image editor for Android. Cut out a subject with a mask, paint behind it, then add vector shapes and type. Keep everything in one editable project and switch between phone, tablet and desktop layouts.
+<p align="center"><strong>Edit a photo, paint over it and add type on a curve. Save the layers together in one project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design Beta APK · Build 198"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Android 10 or later · 5.15 MB · Build 198 · 1.0.7-beta.198</p>
-<p align="center"><a href="#new">What’s new</a> · <a href="#install">Installation</a> · <a href="#gallery">Gallery</a> · <a href="#formats">File formats</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Releases</a></p>
-
-> **Before you try the beta**, back up important projects as `.horus` files. Features and file compatibility may change between builds.
-
-<a id="new"></a>
-## Build 198 · Warp, retouch and size your project
-
-<p align="center">
-  <a href="images/build198-mesh.png"><img src="images/build198-mesh.png" width="31%" alt="Mesh warp grid on an illustrated robot, with curve handle options"></a>
-  <a href="images/build198-move.png"><img src="images/build198-move.png" width="31%" alt="Content-aware move with the sun selected over a mountain landscape"></a>
-  <a href="images/build198-crop.png"><img src="images/build198-crop.png" width="31%" alt="Perspective crop grid over a tilted postcard of a sailboat"></a>
-</p>
-
-**Reshape a drawing.** Drag a curve or an entire row in **Mesh warp**. For a jointed subject, open [Puppet warp](images/build198-pins.png), lock one point and move another.
-
-**Move a subject.** Select the sun and drag it to a new position with **Content-aware move**. Check the old position in the preview, then adjust the blend before applying. For a removal, [protect areas you want to exclude](images/build198-fill.png) from the fill sample.
-
-**Straighten a photo.** Mark the corners of a tilted page in **Perspective crop** or [draw a reference line](images/build198-straighten.png) along the horizon.
-
-**Choose a size.** Open [New project](images/build198-reference.png) and select **A4** under **Reference**. Paper sizes and screen presets share one list. Set the margin, bleed and resolution in the same form. In [Size and print](images/build198-size.png), turn on **Resample image** only when you want the pixel count to change.
-
-<sub>English build 198 interface previews from Android UI tests with native graphics.</sub>
-
-[Read the build 198 notes and testing status](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198)
-
-<details>
-<summary><strong>Earlier changes in Beta 8.3</strong></summary>
-
-
-**Try a tool without changing your project.** Open the information icon beside the active tool and choose **Practice**. Use the sample to paint a mask, adjust a selection or move a corner. Choose **Return to tool** to pick up where you left off.
-
-- **Painting and gestures.** Put up to eight tools on the radial menu. Switch between your last two tools, sample a color temporarily and keep separate size and opacity settings for each brush tool.
-- **Layers and selections.** Check whether you’re painting the image or its mask. Hold a layer thumbnail to reorder it, restore your last selection or refine its edge.
-- **Vectors and transforms.** Find shapes in one place and use a shared properties panel for paths and nodes. Choose a transform mode directly, move the pivot and use guides to align objects.
-- **Color and effects.** Adjust gradients on the canvas, star filters and compare changes. Identify Smart FX by their icons, reorder effects and copy a stack to another layer.
-- **Workspaces.** Choose a tool profile for illustration, compositing, graphic design or photography, or customize your own. Your saved shortcuts stay available.
-- **Files and language.** See a preview while a local `.horus` file opens and confirm which bundled fonts to install. New installations follow a supported device language. Updates keep your selection.
-
-</details>
+<p align="center">Public beta · Android 10 or later · 5.15 MB</p>
+<p align="center"><a href="#gallery">Gallery</a> · <a href="#tools">Tools</a> · <a href="#formats">File formats</a> · <a href="#install">Install</a> · <a href="#new">What’s new</a> · <a href="#feedback">Feedback</a></p>
 
 <a id="gallery"></a>
-## Learn a gesture, then use it in your project
 
-| [![Magic wand practice with two red flowers](images/beta83-flowers.png)](images/beta83-flowers.png) | [![Perspective practice with a frog photo and four corner handles](images/beta83-perspective.png)](images/beta83-perspective.png) |
-| :---: | :---: |
-| **Magic wand** · Tap one flower to select just the connected area. | **Transform** · Drag a corner to change the perspective. |
+## Inside Hórus Design
 
-### On a phone
+Turn a photo into a poster, paint a landscape or draw a logo with Bézier curves. **Hórus Design** keeps photos, brushwork, vector shapes and text on separate layers. Change the sky behind a mountain or recolor a planet while keeping its rings and lettering intact.
 
-<p align="center">
-  <a href="images/beta83-brush.png"><img src="images/beta83-brush.png" width="32%" alt="Brush help and size and opacity sliders"></a>
-  <a href="images/beta83-wand.png"><img src="images/beta83-wand.png" width="32%" alt="Magic wand help for the Parrot layer"></a>
-  <a href="images/beta83-transform.png"><img src="images/beta83-transform.png" width="32%" alt="Transform handles, nudge arrows and the Apply button"></a>
-</p>
+[![Fuji at sunrise, with the mountain, lake and sailboat on separate layers in the Desktop layout](images/fuji.png)](images/fuji.png)
 
-Tap the information icon to see which layer the tool will change. In **Transform**, tap an arrow to move the layer by one document pixel. Hold it to keep moving and tap **Apply** to finish.
+**Fuji · Desktop** &nbsp; The mountain has its own layer. Select it and open [Filters](images/filters.png) to change the light on the peak while the reflection stays untouched. The top menus show shortcuts for working with a keyboard and mouse.
 
-### On a tablet
-
-[![Magic wand open beside a two-layer macaw project on a tablet](images/beta83-tablet.png)](images/beta83-tablet.png)
-
-Select the **Parrot** layer and tap **Practice** to [open the sample](images/beta83-practice.png). When you return to the editor, the bird and sky are still separate layers.
-
-<sub>English previews rendered from the Beta 8.3 Android views in UI tests with native graphics. Sample artwork includes <a href="https://purepng.com/photo/29583/animals-flying-parrot">Flying Parrot by hadiaaltaf</a> (CC0).</sub>
-
-<details>
-<summary><strong>Explore three sample projects from the original gallery</strong></summary>
-
-These English screenshots show the first public beta running on an Android 10 ARM64 emulator. Controls have changed since then. Fuji, Garden and Orbit were created for this gallery and are not bundled with the app.
-
-[![Mount Fuji at sunrise with six layers in the Desktop layout](images/fuji.png)](images/fuji.png)
-
-### Desktop · Build an illustration in layers
-
-In **Fuji**, the mountain, lake and sailboat each have their own layer. Select **Mountain** in the right panel and open **Filters** to adjust the mountain without changing the water. The menu shows keyboard shortcuts next to the commands.
-
-[![The Filters menu with Mountain selected](images/filters.png)](images/filters.png)
-
-### Tablet · Paint behind the flowers
+### Garden · Painting on a tablet
 
 | [![Bright flowers and green leaves in the Garden project](images/garden.png)](images/garden.png) | [![Floating painting tools in the Tablet layout](images/tools.png)](images/tools.png) |
 | :---: | :---: |
 | Select **Leaves** to work behind the flowers. | Open **All** to switch between the brush, pencil and gradient tools. |
 
-### Phone · Design a poster
+Keep the petals on a separate layer and paint the foliage underneath. Use the floating tools to switch brushes, sample a color from the canvas or add a gradient behind the flowers.
+
+### Orbit · Designing a poster on a phone
 
 <p align="center">
   <a href="images/orbit.png"><img src="images/orbit.png" width="32%" alt="Orbit music festival poster in the phone layout"></a>
@@ -100,25 +36,65 @@ In **Fuji**, the mountain, lake and sailboat each have their own layer. Select *
   <a href="images/effects.png"><img src="images/effects.png" width="32%" alt="Color and light adjustments in the Filters panel"></a>
 </p>
 
-Tap the layers icon at the top of the screen and select **Saturn**. Open **Filters → Color & Light** to adjust the planet. The rings, background and lettering keep their original colors.
+Build the poster from a planet, its rings and a few lines of type. Select **Saturn** in the layer stack, then use [RGB curves](images/curves.png) to brighten its highlights. The text stays editable for the next show.
 
-[See the RGB curves panel and the planet’s histogram](images/curves.png)
+<sub>Fuji, Garden and Orbit were made for this gallery. These screenshots show the first public beta on an Android emulator. Some controls have moved since then. The artwork is not included in the APK.</sub>
 
-### Save your work or share a finished image
+<a id="tools"></a>
 
-Choose **.horus** to keep editing on another device. To share a finished image, export a PNG, JPEG or WebP file.
+## Working with the editor
 
-[![Export options for the Garden project](images/export.png)](images/export.png)
+**Choose a workspace.** Phone, Tablet and Desktop are layouts within the Android app. Switch layouts to fit your screen, choose Liquid Glass or Minimalist, and put up to eight favorite tools in the radial menu.
+
+[![Selecting the parrot on its own layer in the Tablet layout](images/beta83-tablet.png)](images/beta83-tablet.png)
+
+**Combine photos and illustrations.** Select the subject, refine the edge with a mask and paint on a layer behind it. Use the Bézier pen to trace an outline or place text on a curve. When a pixel tool needs a raster layer, you can rasterize a copy and keep the original path editable.
+
+**Experiment with color.** Adjust a gradient directly on the canvas. Use Smart FX to change the order of effects or copy the same combination to another layer.
+
+### Retouch, reshape and straighten
+
+<p align="center">
+  <a href="images/build198-mesh.png"><img src="images/build198-mesh.png" width="31%" alt="Mesh warp grid on an illustrated robot, with curve handle options"></a>
+  <a href="images/build198-move.png"><img src="images/build198-move.png" width="31%" alt="Content-aware move with the sun selected over a mountain landscape"></a>
+  <a href="images/build198-crop.png"><img src="images/build198-crop.png" width="31%" alt="Perspective crop grid over a tilted postcard of a sailboat"></a>
+</p>
+
+- **Reshape a drawing.** Bend a whole row in Mesh warp or [pin part of a figure in place](images/build198-pins.png) before rotating a joint.
+- **Move a subject.** Drag the sun across a landscape and preview how the sky fills in behind it. [Protect parts of the image](images/build198-fill.png) to keep them out of the sample.
+- **Correct a photo.** Mark the four corners of a tilted postcard, or [draw a reference line](images/build198-straighten.png) along a horizon to straighten it.
+
+### Learn a tool on a sample
+
+Tap the information icon next to a tool and choose [Practice](images/beta83-practice.png). Try a gesture on the sample, then choose **Return to tool** to pick up where you left off.
+
+| [![Magic wand practice with two red flowers](images/beta83-flowers.png)](images/beta83-flowers.png) | [![Perspective practice with a frog photo and four corner handles](images/beta83-perspective.png)](images/beta83-perspective.png) |
+| :---: | :---: |
+| **Magic wand** · Tap one flower to select just the connected area. | **Transform** · Drag a corner to change the perspective. |
+
+<details>
+<summary><strong>See brush, selection and transform controls on a phone</strong></summary>
+
+<p align="center">
+  <a href="images/beta83-brush.png"><img src="images/beta83-brush.png" width="32%" alt="Brush help and size and opacity sliders"></a>
+  <a href="images/beta83-wand.png"><img src="images/beta83-wand.png" width="32%" alt="Magic wand help for the Parrot layer"></a>
+  <a href="images/beta83-transform.png"><img src="images/beta83-transform.png" width="32%" alt="Transform handles, nudge arrows and the Apply button"></a>
+</p>
+
+Adjust brush size and opacity at the edge of the screen. Hold a layer thumbnail to reorder it. In **Transform**, tap an arrow to move the layer by one document pixel or hold it to keep moving.
 
 </details>
 
-### Feedback
+<sub>Tool previews come from Android UI tests using native graphics in Beta 8.3 and build 198. Parrot artwork by <a href="https://purepng.com/photo/29583/animals-flying-parrot">hadiaaltaf</a> (CC0).</sub>
 
-Use **Feedback** in the app to review a report before sharing it. You can also [open an issue](https://github.com/LuanCF4/Horus-Design-Android/issues). Include the app version, device, Android version and steps to reproduce the issue. Please leave personal files and private details out of public reports.
+### From canvas to print
 
-[Read the release notes for build 198](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198)
+Choose a screen preset or paper size in [New project](images/build198-reference.png). For print, set the resolution, margins and bleed. In [Size and print](images/build198-size.png), leave **Resample image** off to change the physical size while keeping the same pixels.
+
+[![Exporting the Garden illustration from Hórus Design](images/export.png)](images/export.png)
 
 <a id="formats"></a>
+
 ## File formats
 
 | What you want to do | Format |
@@ -132,13 +108,14 @@ Use **Feedback** in the app to review a report before sharing it. You can also [
 Some PSD effects, fonts and objects may change or be rasterized. Keep an editable `.horus` copy before exporting.
 
 <a id="install"></a>
+
 ## Install on Android
 
 1. [Download **Horus-Design-1.0.7-beta.198.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk) on your device.
 2. Open the APK from **Downloads**. If prompted, allow the app you used to open the file to install apps. You can revoke that permission afterward.
-3. On first launch, follow the welcome tour to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
+3. On first launch, follow the [welcome tour](images/welcome.png) to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
 
-**Updating from GitHub Beta 8.3?** Back up important projects as `.horus` files, open the new APK and select **Update**. Both versions use the same Android package and signing certificate. Uninstalling can erase local projects.
+**Before updating**, back up important projects as `.horus` files. If you have GitHub Beta 8.3, open the APK and choose **Update**. Uninstalling can erase local projects.
 
 The built-in file browser may request broad file access to browse folders on your device.
 
@@ -147,14 +124,14 @@ The built-in file browser may request broad file access to browse folders on you
 
 | Item | Details |
 | --- | --- |
-| Version | 1.0.7-beta.198 · build 198 |
+| GitHub release | 1.0.7-beta.198 · build 198 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
 | File size | 5,151,498 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-APK SHA-256
+[APK SHA-256](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk.sha256)
 
 ```text
 f45c81cbdd747bfadb53c43d0de417f9d1bdf193ef820a3df2c67ad1e4fdce5f
@@ -162,6 +139,18 @@ f45c81cbdd747bfadb53c43d0de417f9d1bdf193ef820a3df2c67ad1e4fdce5f
 
 </details>
 
+<a id="new"></a>
+
+## What’s new
+
+**Build 198** brings on-canvas mesh and puppet warping, more control over retouching, a single mask panel and print measurements. [Read the release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198) · [All releases](https://github.com/LuanCF4/Horus-Design-Android/releases)
+
+<a id="feedback"></a>
+
+## Help shape the beta
+
+If a tool behaves unexpectedly, use **Feedback** in Hórus to review a report before sharing it, or [open an issue](https://github.com/LuanCF4/Horus-Design-Android/issues). Include your device, Android version, app build and the steps that led to the problem. Leave private files and personal details out of public reports.
+
 ---
 
-**Hórus Design** · Created by Luan Cruz Fernandes · [Beta release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198)
+**Hórus Design** · Created by Luan Cruz Fernandes
