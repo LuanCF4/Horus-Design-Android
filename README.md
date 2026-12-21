@@ -5,9 +5,9 @@
 **Hórus Design Beta** is a layer-based image editor for Android. Cut out a subject with a mask, paint behind it, then add vector shapes and type. Keep everything in one editable project and switch between phone, tablet and desktop layouts.
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.teste.198/Horus-Design-1.0.7-beta.teste.198.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design Beta APK · Build 198"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design Beta APK · Build 198"></a>
 </p>
-<p align="center">Android 10 or later · 5.15 MB · Build 198 · 1.0.7-beta.teste.198</p>
+<p align="center">Android 10 or later · 5.15 MB · Build 198 · 1.0.7-beta.198</p>
 <p align="center"><a href="#new">What’s new</a> · <a href="#install">Installation</a> · <a href="#gallery">Gallery</a> · <a href="#formats">File formats</a> · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases">Releases</a></p>
 
 > **Before you try the beta**, back up important projects as `.horus` files. Features and file compatibility may change between builds.
@@ -31,7 +31,7 @@
 
 <sub>English build 198 interface previews from Android UI tests with native graphics.</sub>
 
-[Read the build 198 notes and testing status](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.teste.198)
+[Read the build 198 notes and testing status](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198)
 
 <details>
 <summary><strong>Earlier changes in Beta 8.3</strong></summary>
@@ -116,7 +116,7 @@ Choose **.horus** to keep editing on another device. To share a finished image, 
 
 Use **Feedback** in the app to review a report before sharing it. You can also [open an issue](https://github.com/LuanCF4/Horus-Design-Android/issues). Include the app version, device, Android version and steps to reproduce the issue. Please leave personal files and private details out of public reports.
 
-[Read the release notes for build 198](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.teste.198)
+[Read the release notes for build 198](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198)
 
 <a id="formats"></a>
 ## File formats
@@ -134,7 +134,7 @@ Some PSD effects, fonts and objects may change or be rasterized. Keep an editabl
 <a id="install"></a>
 ## Install on Android
 
-1. [Download **Horus-Design-1.0.7-beta.teste.198.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.teste.198/Horus-Design-1.0.7-beta.teste.198.apk) on your device.
+1. [Download **Horus-Design-1.0.7-beta.198.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk) on your device.
 2. Open the APK from **Downloads**. If prompted, allow the app you used to open the file to install apps. You can revoke that permission afterward.
 3. On first launch, follow the welcome tour to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
 
@@ -147,7 +147,7 @@ The built-in file browser may request broad file access to browse folders on you
 
 | Item | Details |
 | --- | --- |
-| Version | 1.0.7-beta.teste.198 · build 198 |
+| Version | 1.0.7-beta.198 · build 198 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
@@ -164,4 +164,4 @@ f45c81cbdd747bfadb53c43d0de417f9d1bdf193ef820a3df2c67ad1e4fdce5f
 
 ---
 
-**Hórus Design** · Created by Luan Cruz Fernandes · [Beta release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.teste.198)
+**Hórus Design** · Created by Luan Cruz Fernandes · [Beta release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198)
