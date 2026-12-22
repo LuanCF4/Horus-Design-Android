@@ -5,7 +5,7 @@
 <p align="center"><strong>Edit a photo, paint over it and add type on a curve. Save the layers together in one project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.199/Horus-Design-1.0.7-beta.199.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
 <p align="center">Public beta · Android 10 or later · 5.15 MB</p>
 <p align="center"><a href="#gallery">Gallery</a> · <a href="#tools">Tools</a> · <a href="#formats">File formats</a> · <a href="#install">Install</a> · <a href="#new">What’s new</a> · <a href="#feedback">Feedback</a></p>
@@ -111,11 +111,11 @@ Some PSD effects, fonts and objects may change or be rasterized. Keep an editabl
 
 ## Install on Android
 
-1. [Download **Horus-Design-1.0.7-beta.198.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk) on your device.
+1. [Download **Horus-Design-1.0.7-beta.199.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.199/Horus-Design-1.0.7-beta.199.apk) on your device.
 2. Open the APK from **Downloads**. If prompted, allow the app you used to open the file to install apps. You can revoke that permission afterward.
 3. On first launch, follow the [welcome tour](images/welcome.png) to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
 
-**Before updating**, back up important projects as `.horus` files. If you have GitHub Beta 8.3, open the APK and choose **Update**. Uninstalling can erase local projects.
+**Before updating**, back up important projects as `.horus` files. If you have build 198 from GitHub, open the APK and choose **Update**. Uninstalling can erase local projects.
 
 The built-in file browser may request broad file access to browse folders on your device.
 
@@ -124,17 +124,17 @@ The built-in file browser may request broad file access to browse folders on you
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.198 · build 198 |
+| GitHub release | 1.0.7-beta.199 · build 199 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 5,151,498 bytes |
+| File size | 5,151,486 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[APK SHA-256](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.198/Horus-Design-1.0.7-beta.198.apk.sha256)
+[APK SHA-256](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.199/Horus-Design-1.0.7-beta.199.apk.sha256)
 
 ```text
-f45c81cbdd747bfadb53c43d0de417f9d1bdf193ef820a3df2c67ad1e4fdce5f
+ca5ed1af7d36ea84c6ce8edaf8b7ba769546620a2e58bd754d8a35ff7b6ba1bd
 ```
 
 </details>
@@ -143,7 +143,16 @@ f45c81cbdd747bfadb53c43d0de417f9d1bdf193ef820a3df2c67ad1e4fdce5f
 
 ## What’s new
 
-**Build 198** brings on-canvas mesh and puppet warping, more control over retouching, a single mask panel and print measurements. [Read the release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.198) · [All releases](https://github.com/LuanCF4/Horus-Design-Android/releases)
+### Build 199 · Edit text on the canvas
+
+Tap the artwork with **Text** and start typing. Double-tap a word to style it. Use the gear next to the checkmark to open the formatting panel, then tap the keyboard icon to keep writing. Drag the side handles to adjust line breaks.
+
+<p align="center">
+  <a href="images/build199-phone.png"><img src="images/build199-phone.png" width="19%" alt="Phone layout with the text cursor in a landscape poster and font, size and color controls below"></a>
+  <a href="images/build199-desktop.png"><img src="images/build199-desktop.png" width="72%" alt="Desktop layout with one word selected in a landscape poster and the text formatting panel open"></a>
+</p>
+
+[See the Tablet layout](images/build199-tablet.png) · [Release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.199) · [All releases](https://github.com/LuanCF4/Horus-Design-Android/releases)
 
 <a id="feedback"></a>
 
