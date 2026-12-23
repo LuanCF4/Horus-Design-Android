@@ -5,9 +5,9 @@
 <p align="center"><strong>Edit a photo, paint over it and add type on a curve. Save the layers together in one project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Design-1.0.7-beta.200.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.201/Horus-Design-1.0.7-beta.201.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Public beta · Build 200 · Android 10 or later · 5.28 MB</p>
+<p align="center">Public beta · Build 201 · Android 10 or later · 5.30 MB</p>
 <p align="center"><a href="#gallery">Gallery</a> · <a href="#tools">Tools</a> · <a href="#addons">Addons</a> · <a href="#formats">File formats</a> · <a href="#install">Install</a> · <a href="#new">What’s new</a> · <a href="#feedback">Feedback</a></p>
 
 <a id="gallery"></a>
@@ -111,11 +111,11 @@ Some PSD effects, fonts and objects may change or be rasterized. Keep an editabl
 
 ## Install on Android
 
-1. [Download **Horus-Design-1.0.7-beta.200.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Design-1.0.7-beta.200.apk) on your device.
+1. [Download **Horus-Design-1.0.7-beta.201.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.201/Horus-Design-1.0.7-beta.201.apk) on your device.
 2. Open the APK from **Downloads**. If prompted, allow the app you used to open the file to install apps. You can revoke that permission afterward.
 3. On first launch, follow the [welcome tour](images/welcome.png) to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
 
-**Before updating**, back up important projects as `.horus` files. If you have build 198 or 199 from GitHub, open the APK and choose **Update**. Uninstalling can erase local projects.
+**Before updating**, back up important projects as `.horus` files. If you have build 198, 199 or 200 from GitHub, open the APK and choose **Update**. Uninstalling can erase local projects.
 
 The built-in file browser may request broad file access to browse folders on your device.
 
@@ -124,17 +124,17 @@ The built-in file browser may request broad file access to browse folders on you
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.200 · build 200 |
+| GitHub release | 1.0.7-beta.201 · build 201 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 5,281,916 bytes |
+| File size | 5,298,732 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[APK SHA-256](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Design-1.0.7-beta.200.apk.sha256)
+[APK SHA-256](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.201/Horus-Design-1.0.7-beta.201.apk.sha256)
 
 ```text
-1fe11ee5df692995ff201cdd268b8c0cb094c71a8eb7e4365449be73d02d93ba
+56ceb7a25c7f07202a780f064319457065a76d4984b318be610b33af835ea5f9
 ```
 
 </details>
@@ -143,15 +143,38 @@ The built-in file browser may request broad file access to browse folders on you
 
 ## What’s new
 
-### Build 200 · Addons and live previews
+### Build 201 · Displacement maps
 
-Zoom in on a filter, compare it with the original and zoom back out to judge the result alongside the other layers. Try the same workflow with selections, masks and layer styles. Vector tools now group controls around the shape, nodes or path you’re editing.
+Turn a photo into a grayscale map on its own layer, then use it to bend another image. Build 201 adds the displacement operation used by **Dobra**, including horizontal and vertical controls, texture tiling and the high-contrast Melt effect.
+
+[Build 201 release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.201) · [Android APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.201/Horus-Design-1.0.7-beta.201.apk)
 
 <a id="addons"></a>
 
-### Try an addon
+## Addons
 
-[Download Retícula](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Reticula.horusaddon) and open **Settings → Addons → Install addon**. Select the file and review its permissions. In an open project, choose **Filters → Artistic → Dither Screen**. Pick a preset, change the ink colors and pinch to inspect the dots before applying.
+Download an addon below. In Hórus, choose **Settings → Addons → Install addon**, select the `.horusaddon` file and review the requested access. Each project has its own releases, installation guide and offline preset comparison.
+
+| Project | Where to open it | Download |
+| --- | --- | --- |
+| [**Dobra**](https://github.com/LuanCF4/Horus-Dobra) · 12 presets · build 201+ | Filters → Distort → Dobra | [Dobra.horusaddon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra.horusaddon) |
+| [**Retícula**](https://github.com/LuanCF4/Horus-Reticula) · 16 presets · build 200+ | Filters → Artistic → Dither Screen | [Reticula.horusaddon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon) |
+
+### Dobra · Warp an image
+
+Choose **Satin** for soft folds or **Lava** for a fluid distortion. Pinch to inspect details. Use **Map output** to keep the grayscale map on a separate layer. [Compare all 12 presets](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html).
+
+| [![Satin warp](images/build201-satin.png)](images/build201-satin.png) | [![Lava warp](images/build201-lava.png)](images/build201-lava.png) | [![Melted effect](images/build201-melted.png)](images/build201-melted.png) |
+| :---: | :---: | :---: |
+| **Satin** | **Lava** | **Melted** |
+
+### Live previews from build 200
+
+Zoom in on a filter, compare it with the original and zoom back out to judge the result alongside the other layers. Try the same workflow with selections, masks and layer styles. Vector tools now group controls around the shape, nodes or path you’re editing.
+
+### Retícula · Dithering and halftones
+
+[Download Retícula](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon) and open **Settings → Addons → Install addon**. Select the file and review its permissions. In an open project, choose **Filters → Artistic → Dither Screen**. Pick a preset, change the ink colors and pinch to inspect the dots before applying.
 
 | [![Frog rendered with the Cobalt preset](images/build200-cobalt.png)](images/build200-cobalt.png) | [![Frog rendered with the Mango preset](images/build200-mango.png)](images/build200-mango.png) | [![Frog rendered with the Neon preset](images/build200-neon.png)](images/build200-neon.png) |
 | :---: | :---: | :---: |
