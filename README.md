@@ -14,8 +14,8 @@
 <a id="new"></a><a id="gallery"></a>
 
 <p align="center">
-  <a href="images/build202-curves-phone.png"><img src="images/build202-curves-phone.png" width="23%" alt="Phone layout with G1 to G4 corner profiles"></a>
-  <a href="images/build202-single-tablet.png"><img src="images/build202-single-tablet.png" width="68%" alt="Tablet layout with a bevel on the top right corner and three rounded corners"></a>
+  <a href="images/build202-curves-phone.png"><img src="images/build202-curves-phone.png" width="24%" alt="Phone layout with G1 to G4 corner profiles"></a>
+  <a href="images/build202-single-tablet.png"><img src="images/build202-single-tablet.png" width="67%" alt="Tablet layout with a bevel on the top right corner and three rounded corners"></a>
 </p>
 
 **One project, three layouts.** Edit a single corner, paint behind a subject or set type directly on the canvas. Switch between Phone, Tablet and [Desktop](images/build202-select-desktop.png) on Android. Save layers in <code>.horus</code> or work with PSD and SVG files.
