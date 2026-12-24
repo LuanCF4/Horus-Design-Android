@@ -5,9 +5,9 @@
 <p align="center"><strong>Edit a photo, paint over it and add type on a curve. Save the layers together in one project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.201/Horus-Design-1.0.7-beta.201.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Public beta · Build 201 · Android 10 or later · 5.30 MB</p>
+<p align="center">Public beta · Build 202 · Android 10 or later · 5.34 MB</p>
 <p align="center"><a href="#gallery">Gallery</a> · <a href="#tools">Tools</a> · <a href="#addons">Addons</a> · <a href="#formats">File formats</a> · <a href="#install">Install</a> · <a href="#new">What’s new</a> · <a href="#feedback">Feedback</a></p>
 
 <a id="gallery"></a>
@@ -111,11 +111,11 @@ Some PSD effects, fonts and objects may change or be rasterized. Keep an editabl
 
 ## Install on Android
 
-1. [Download **Horus-Design-1.0.7-beta.201.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.201/Horus-Design-1.0.7-beta.201.apk) on your device.
+1. [Download **Horus-Design-1.0.7-beta.202.apk**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk) on your device.
 2. Open the APK from **Downloads**. If prompted, allow the app you used to open the file to install apps. You can revoke that permission afterward.
 3. On first launch, follow the [welcome tour](images/welcome.png) to choose your interface style and layout. Select **Open file** to start with an image or **New project** for a blank canvas.
 
-**Before updating**, back up important projects as `.horus` files. If you have build 198, 199 or 200 from GitHub, open the APK and choose **Update**. Uninstalling can erase local projects.
+**Before updating**, back up important projects as `.horus` files. If you have build 198, 199, 200 or 201 from GitHub, open the APK and choose **Update**. Uninstalling can erase local projects.
 
 The built-in file browser may request broad file access to browse folders on your device.
 
@@ -124,17 +124,17 @@ The built-in file browser may request broad file access to browse folders on you
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.201 · build 201 |
+| GitHub release | 1.0.7-beta.202 · build 202 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 5,298,732 bytes |
+| File size | 5,338,758 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[APK SHA-256](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.201/Horus-Design-1.0.7-beta.201.apk.sha256)
+[APK SHA-256](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk.sha256)
 
 ```text
-56ceb7a25c7f07202a780f064319457065a76d4984b318be610b33af835ea5f9
+59564e03095f16e11c4fac71d91403b6d3d969be150c590b527b69cfafb7157f
 ```
 
 </details>
@@ -142,6 +142,28 @@ The built-in file browser may request broad file access to browse folders on you
 <a id="new"></a>
 
 ## What’s new
+
+### Build 202 · Shape each corner on the canvas
+
+Pick a shape on the artwork or in **Layers**. New independent shapes have their own layer next to your photos and text. The controls for fill, stroke, corners and points follow your selection.
+
+<p align="center">
+  <a href="images/build202-curves-phone.png"><img src="images/build202-curves-phone.png" width="23%" alt="Phone with the G3 profile selected and all four corner handles visible"></a>
+  <a href="images/build202-single-tablet.png"><img src="images/build202-single-tablet.png" width="68%" alt="Tablet with a 42.5 px bevel on one corner and curved edges on the others"></a>
+</p>
+
+**Try it on a square.** Open **Corners**, drag an inner handle and choose **Curve**. Switch between **G1**, **G2**, **G3** and **G4** at the same radius. To cut just one corner, switch to **Single**, select the corner and choose **Bevel**. Tap the radius to type an exact value.
+
+<details>
+<summary><strong>See the Desktop layout and combine two shapes</strong></summary>
+
+<a href="images/build202-select-desktop.png"><img src="images/build202-select-desktop.png" width="100%" alt="Desktop selection controls below the menus, with the Square layer highlighted"></a>
+
+Select the base, choose **Multi** and pick the second shape. Use **Construct → Subtract** to cut a hole. You can still edit the source contours with **Points**.
+
+</details>
+
+[Build 202 release notes](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.202) · [Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk)
 
 ### Build 201 · Displacement maps
 
@@ -153,36 +175,74 @@ Turn a photo into a grayscale map on its own layer, then use it to bend another 
 
 ## Addons
 
-Download an addon below. In Hórus, choose **Settings → Addons → Install addon**, select the `.horusaddon` file and review the requested access. Each project has its own releases, installation guide and offline preset comparison.
+Compare a preset on a photograph and an illustrated poster, or see how metal catches the light on type and icons. The four galleries contain **186 results rendered by Hórus**. Open a thumbnail for a closer look.
 
-| Project | Where to open it | Download |
-| --- | --- | --- |
-| [**Dobra**](https://github.com/LuanCF4/Horus-Dobra) · 12 presets · build 201+ | Filters → Distort → Dobra | [Dobra.horusaddon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra.horusaddon) |
-| [**Retícula**](https://github.com/LuanCF4/Horus-Reticula) · 16 presets · build 200+ | Filters → Artistic → Dither Screen | [Reticula.horusaddon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon) |
+**Install** · Download a pack and open **Settings → Addons → Install addon**. Choose the file and review its requested access. The packs are optional and can be disabled individually in Settings. Only install files from sources you trust.
 
-### Dobra · Warp an image
+| Addon | Find it in Filters | Gallery | Download |
+| --- | --- | --- | --- |
+| [**Cromo**](https://github.com/LuanCF4/Horus-Cromo) | Cromo | [30 examples](https://github.com/LuanCF4/Horus-Cromo/blob/main/GALLERY.md) | [Cromo.horusaddon](https://github.com/LuanCF4/Horus-Cromo/releases/download/v1.0.0/Cromo.horusaddon) |
+| [**Dobra**](https://github.com/LuanCF4/Horus-Dobra) | Distort → Dobra | [24 examples](https://github.com/LuanCF4/Horus-Dobra/blob/main/GALLERY.md) | [Dobra.horusaddon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra.horusaddon) |
+| [**Retícula**](https://github.com/LuanCF4/Horus-Reticula) | Artistic → Dither Screen | [32 examples](https://github.com/LuanCF4/Horus-Reticula/blob/main/GALLERY.md) | [Reticula.horusaddon](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon) |
+| [**Fósforo CRT**](https://github.com/LuanCF4/Horus-Fosforo-CRT) | Fósforo CRT | [100 examples](https://github.com/LuanCF4/Horus-Fosforo-CRT/blob/main/GALLERY.md) | [Fosforo-CRT.horusaddon](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT.horusaddon) |
 
-Choose **Satin** for soft folds or **Lava** for a fluid distortion. Pinch to inspect details. Use **Map output** to keep the grayscale map on a separate layer. [Compare all 12 presets](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html).
+Download an **offline preview** and open the HTML file in a browser to move the divider between the original and the effect. Each pack has a separate release history.
 
-| [![Satin warp](images/build201-satin.png)](images/build201-satin.png) | [![Lava warp](images/build201-lava.png)](images/build201-lava.png) | [![Melted effect](images/build201-melted.png)](images/build201-melted.png) |
+### Cromo · Chrome lettering and reflections
+
+Two filters share ten finishes. Try **3D Chrome** on a transparent layer with bold lettering or an icon. Use **Liquid metal** for reflections that follow the light and shadow in a photograph.
+
+| [![Cromo · Plasma · type](images/addons/cromo-type-07.png)](images/addons/cromo-type-07.png) | [![Cromo · Gold · icon](images/addons/cromo-icon-02.png)](images/addons/cromo-icon-02.png) | [![Cromo · Emerald · photo](images/addons/cromo-photo-10.png)](images/addons/cromo-photo-10.png) |
+| :---: | :---: | :---: |
+| **Plasma** | **Gold** | **Emerald** |
+
+[Compare all 30 results](https://github.com/LuanCF4/Horus-Cromo/blob/main/GALLERY.md) · [Offline preview](https://github.com/LuanCF4/Horus-Cromo/releases/download/v1.0.0/Cromo-Preview.html) · [Installation and settings](https://github.com/LuanCF4/Horus-Cromo#install)
+
+### Dobra · Bend an image with a map
+
+Try **Satin** for soft folds or **Lava** for fluid distortion. **Map output** keeps the grayscale map on its own layer. Compare the sun and lettering in Crystal with the undistorted poster.
+
+| [![Dobra · Satin · photo](images/addons/dobra-photo-02.png)](images/addons/dobra-photo-02.png) | [![Dobra · Lava · photo](images/addons/dobra-photo-06.png)](images/addons/dobra-photo-06.png) | [![Dobra · Melted · photo](images/addons/dobra-photo-11.png)](images/addons/dobra-photo-11.png) |
 | :---: | :---: | :---: |
 | **Satin** | **Lava** | **Melted** |
+
+| [![Dobra · Original · poster](images/addons/dobra-poster-00.png)](images/addons/dobra-poster-00.png) | [![Dobra · Crystal · poster](images/addons/dobra-poster-04.png)](images/addons/dobra-poster-04.png) | [![Dobra · Fabric · poster](images/addons/dobra-poster-07.png)](images/addons/dobra-poster-07.png) |
+| :---: | :---: | :---: |
+| **Original** | **Crystal** | **Fabric** |
+
+[Compare all 24 results](https://github.com/LuanCF4/Horus-Dobra/blob/main/GALLERY.md) · [Offline preview](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html) · [Installation and settings](https://github.com/LuanCF4/Horus-Dobra#install)
+
+### Retícula · Print with dots and ink
+
+Change the ink and paper colors, then pinch to inspect the dots before applying. **Local diffusion** in **Tools → Retouch** lets you work on a small area with a brush.
+
+| [![Retícula · Cobalt · photo](images/addons/reticula-photo-01.png)](images/addons/reticula-photo-01.png) | [![Retícula · Mango · photo](images/addons/reticula-photo-02.png)](images/addons/reticula-photo-02.png) | [![Retícula · Neon · photo](images/addons/reticula-photo-08.png)](images/addons/reticula-photo-08.png) |
+| :---: | :---: | :---: |
+| **Cobalt** | **Mango** | **Neon** |
+
+| [![Retícula · Berry · poster](images/addons/reticula-poster-06.png)](images/addons/reticula-poster-06.png) | [![Retícula · Newsprint · poster](images/addons/reticula-poster-07.png)](images/addons/reticula-poster-07.png) | [![Retícula · Poster · poster](images/addons/reticula-poster-14.png)](images/addons/reticula-poster-14.png) |
+| :---: | :---: | :---: |
+| **Berry** | **Newsprint** | **Poster** |
+
+[Compare all 32 results](https://github.com/LuanCF4/Horus-Reticula/blob/main/GALLERY.md) · [Offline preview](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula-Preview.html) · [Installation and settings](https://github.com/LuanCF4/Horus-Reticula#install)
+
+### Fósforo CRT · Recreate screens and signals
+
+Choose from five filters. Try the scanlines of **CRT tube**, the tracking errors of **Analog signal** or the outlines in **Contours**. Compare **Halftone** and **LCD** on the same sky.
+
+| [![Fósforo CRT · Tracking · photo](images/addons/fosforo-crt-photo-12.png)](images/addons/fosforo-crt-photo-12.png) | [![Fósforo CRT · CMY · photo](images/addons/fosforo-crt-photo-35.png)](images/addons/fosforo-crt-photo-35.png) | [![Fósforo CRT · TFT 16 · photo](images/addons/fosforo-crt-photo-46.png)](images/addons/fosforo-crt-photo-46.png) |
+| :---: | :---: | :---: |
+| **Tracking** | **CMY** | **TFT 16** |
+
+| [![Fósforo CRT · Arcade 90 · poster](images/addons/fosforo-crt-poster-01.png)](images/addons/fosforo-crt-poster-01.png) | [![Fósforo CRT · Sonar · poster](images/addons/fosforo-crt-poster-21.png)](images/addons/fosforo-crt-poster-21.png) | [![Fósforo CRT · Pocket 89 · poster](images/addons/fosforo-crt-poster-41.png)](images/addons/fosforo-crt-poster-41.png) |
+| :---: | :---: | :---: |
+| **Arcade 90** | **Sonar** | **Pocket 89** |
+
+[Compare all 100 results](https://github.com/LuanCF4/Horus-Fosforo-CRT/blob/main/GALLERY.md) · [Offline preview](https://github.com/LuanCF4/Horus-Fosforo-CRT/releases/download/v1.0.0/Fosforo-CRT-Preview.html) · [Installation and settings](https://github.com/LuanCF4/Horus-Fosforo-CRT#install)
 
 ### Live previews from build 200
 
 Zoom in on a filter, compare it with the original and zoom back out to judge the result alongside the other layers. Try the same workflow with selections, masks and layer styles. Vector tools now group controls around the shape, nodes or path you’re editing.
-
-### Retícula · Dithering and halftones
-
-[Download Retícula](https://github.com/LuanCF4/Horus-Reticula/releases/download/v1.1/Reticula.horusaddon) and open **Settings → Addons → Install addon**. Select the file and review its permissions. In an open project, choose **Filters → Artistic → Dither Screen**. Pick a preset, change the ink colors and pinch to inspect the dots before applying.
-
-| [![Frog rendered with the Cobalt preset](images/build200-cobalt.png)](images/build200-cobalt.png) | [![Frog rendered with the Mango preset](images/build200-mango.png)](images/build200-mango.png) | [![Frog rendered with the Neon preset](images/build200-neon.png)](images/build200-neon.png) |
-| :---: | :---: | :---: |
-| **Cobalt** | **Mango** | **Neon** |
-
-<sub>Three of the 16 presets rendered by Hórus on the same practice image. Select any image to see the pattern up close.</sub>
-
-Addons are optional. The APK includes no preinstalled packs. Enable or disable individual tools in Settings. Install only files from sources you trust.
 
 ### Build your own addon
 
