@@ -5,9 +5,9 @@
 <p align="center"><strong>Edit photos, paint and draw with vectors in one layered project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk"><img src="images/download.svg" width="310" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Public beta · Android 10+ · 5.34 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk.sha256">SHA-256</a></p>
+<p align="center">Public beta · Android 10+ · 5.34 MB</p>
 
 <p align="center"><a href="GALLERY.md">Gallery</a> · <a href="ADDONS.md">Addons</a> · <a href="#install">Install</a></p>
 
@@ -15,24 +15,24 @@
 
 **Phone, Tablet and Desktop layouts.** Paint behind a subject, refine a mask or edit text on the canvas. Save layers in <code>.horus</code> or work with PSD and SVG files.
 
-[Explore the tools](GALLERY.md#tools) · [File formats](GALLERY.md#formats)
+[Editing tools](GALLERY.md#tools) · [File formats](GALLERY.md#formats)
 
 ## Addons
 
 <p align="center">
-  <a href="ADDONS.md#cromo"><img src="images/addons/cromo-type-07.png" width="24%" alt="Cromo · chrome lettering"></a>
-  <a href="ADDONS.md#dobra"><img src="images/addons/dobra-photo-06.png" width="24%" alt="Dobra · liquid distortion"></a>
-  <a href="ADDONS.md#reticula"><img src="images/addons/reticula-poster-06.png" width="24%" alt="Retícula · two-tone printed poster"></a>
-  <a href="ADDONS.md#fosforo"><img src="images/addons/fosforo-crt-poster-21.png" width="24%" alt="Fósforo CRT · glowing contours"></a>
+  <a href="ADDONS.md#cromo"><img src="images/addons/cromo-photo-10.png" width="23%" alt="Cromo · liquid metal photo"></a>
+  <a href="ADDONS.md#dobra"><img src="images/addons/dobra-photo-06.png" width="23%" alt="Dobra · liquid distortion"></a>
+  <a href="ADDONS.md#reticula"><img src="images/addons/reticula-poster-06.png" width="23%" alt="Retícula · two-tone printed poster"></a>
+  <a href="ADDONS.md#fosforo"><img src="images/addons/fosforo-crt-poster-21.png" width="23%" alt="Fósforo CRT · glowing contours"></a>
 </p>
 
 <p align="center"><a href="ADDONS.md#cromo">Cromo</a> · <a href="ADDONS.md#dobra">Dobra</a> · <a href="ADDONS.md#reticula">Retícula</a> · <a href="ADDONS.md#fosforo">Fósforo CRT</a></p>
 
-[Browse all 186 examples and downloads](ADDONS.md) · [Create an addon](ADDONS.md#build-your-own-addon)
+[Downloads and examples](ADDONS.md) · [Developer kit](ADDONS.md#build-your-own-addon)
 
 ## Install
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk), open it on Android and follow the prompts. Choose a layout and theme in the [welcome tour](images/welcome.png).
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk) and open it on Android. Choose your layout and theme in the [welcome tour](images/welcome.png).
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
@@ -56,6 +56,6 @@ Before updating, back up important projects as <code>.horus</code> files. Choose
 
 <a id="new"></a><a id="feedback"></a>
 
-[Report a bug](https://github.com/LuanCF4/Horus-Design-Android/issues) · [Release notes and previous versions](https://github.com/LuanCF4/Horus-Design-Android/releases)
+[Report a bug](https://github.com/LuanCF4/Horus-Design-Android/issues) · [Release history](https://github.com/LuanCF4/Horus-Design-Android/releases)
 
-<sub>Created by Luan Cruz Fernandes · Fuji shown in an earlier Android beta.</sub>
+<sub>Created by Luan Cruz Fernandes</sub>
