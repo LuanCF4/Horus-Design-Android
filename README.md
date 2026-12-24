@@ -9,30 +9,39 @@
 </p>
 <p align="center">Public beta · Android 10+ · 5.34 MB</p>
 
-<p align="center"><a href="GALLERY.md">Gallery</a> · <a href="ADDONS.md">Addons</a> · <a href="#install">Install</a></p>
+<p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install</a></p>
 
-[![Fuji at sunrise in the Hórus editor, with the mountain and its reflection on separate layers](images/fuji.png)](images/fuji.png)
+<a id="new"></a><a id="gallery"></a>
 
-**Phone, Tablet and Desktop layouts.** Paint behind a subject, refine a mask or edit text on the canvas. Save layers in <code>.horus</code> or work with PSD and SVG files.
+<p align="center">
+  <a href="images/build202-curves-phone.png"><img src="images/build202-curves-phone.png" width="23%" alt="Phone layout with G1 to G4 corner profiles"></a>
+  <a href="images/build202-single-tablet.png"><img src="images/build202-single-tablet.png" width="68%" alt="Tablet layout with a bevel on the top right corner and three rounded corners"></a>
+</p>
 
-[Editing tools](GALLERY.md#tools) · [File formats](GALLERY.md#formats)
+**One project, three layouts.** Edit a single corner, paint behind a subject or set type directly on the canvas. Switch between Phone, Tablet and [Desktop](images/build202-select-desktop.png) on Android. Save layers in <code>.horus</code> or work with PSD and SVG files.
 
 ## Addons
 
 <p align="center">
-  <a href="ADDONS.md#cromo"><img src="images/addons/cromo-photo-10.png" width="23%" alt="Cromo · liquid metal photo"></a>
-  <a href="ADDONS.md#dobra"><img src="images/addons/dobra-photo-06.png" width="23%" alt="Dobra · liquid distortion"></a>
-  <a href="ADDONS.md#reticula"><img src="images/addons/reticula-poster-06.png" width="23%" alt="Retícula · two-tone printed poster"></a>
-  <a href="ADDONS.md#fosforo"><img src="images/addons/fosforo-crt-poster-21.png" width="23%" alt="Fósforo CRT · glowing contours"></a>
+  <a href="https://github.com/LuanCF4/Horus-Cromo"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Cromo/3ffaf95e82a1f672138df0352e3e64dcd0873481/images/examples/photo-10.png" width="23%" alt="Cromo · Liquid metal"></a>
+  <a href="https://github.com/LuanCF4/Horus-Dobra"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Dobra/f88d4a5ca93ff5b9cd35f1112c907b440ea838bf/images/examples/photo-06.png" width="23%" alt="Dobra · Displacement"></a>
+  <a href="https://github.com/LuanCF4/Horus-Reticula"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Reticula/b355406a071c25eec53d7225749940c926b6759a/images/examples/poster-06.png" width="23%" alt="Retícula · Dithering"></a>
+  <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Fosforo-CRT/c5911fcd25cb5c357ad205e19d4efef096947a32/images/examples/poster-21.png" width="23%" alt="Fósforo CRT · CRT contours"></a>
 </p>
+<p align="center"><a href="https://github.com/LuanCF4/Horus-Cromo">Cromo</a> · <a href="https://github.com/LuanCF4/Horus-Dobra">Dobra</a> · <a href="https://github.com/LuanCF4/Horus-Reticula">Retícula</a> · <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT">Fósforo CRT</a></p>
 
-<p align="center"><a href="ADDONS.md#cromo">Cromo</a> · <a href="ADDONS.md#dobra">Dobra</a> · <a href="ADDONS.md#reticula">Retícula</a> · <a href="ADDONS.md#fosforo">Fósforo CRT</a></p>
+Choose a pack above to see examples and download it. Open **Settings → Addons → Install addon** and review its permissions.
 
-[Downloads and examples](ADDONS.md) · [Developer kit](ADDONS.md#build-your-own-addon)
+<details>
+<summary>Addon developer guides</summary>
+
+[English PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-EN.pdf) · [Português PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-PT-BR.pdf) · [Offline HTML](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons.html) · [Developer kit](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-Kit.zip)
+
+</details>
 
 ## Install
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk) and open it on Android. Choose your layout and theme in the [welcome tour](images/welcome.png).
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.202/Horus-Design-1.0.7-beta.202.apk) and open it on Android. Choose your layout and theme on first launch.
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
@@ -54,8 +63,8 @@ Before updating, back up important projects as <code>.horus</code> files. Choose
 
 </details>
 
-<a id="new"></a><a id="feedback"></a>
+<a id="feedback"></a>
 
 [Report a bug](https://github.com/LuanCF4/Horus-Design-Android/issues) · [Release history](https://github.com/LuanCF4/Horus-Design-Android/releases)
 
-<sub>Created by Luan Cruz Fernandes</sub>
+<sub>Created by Luan Cruz Fernandes · Editor views from the current beta, rendered with Robolectric.</sub>
