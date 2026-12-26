@@ -5,20 +5,20 @@
 <p align="center"><strong>Edit photos, paint and draw with vectors in one layered project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.203/Horus-Design-1.0.7-beta.203.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.204/Horus-Design-1.0.7-beta.204.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Public beta · Android 10+ · 5.34 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.203">What’s new</a></p>
+<p align="center">Public beta · Android 10+ · 5.39 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.204">What’s new</a></p>
 
 <p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install</a></p>
 
 <a id="new"></a><a id="gallery"></a>
 
 <p align="center">
-  <a href="images/editor-phone.png"><img src="images/editor-phone.png" width="24%" alt="Resize editable text on a sunset poster in the Phone layout"></a>
-  <a href="images/editor-tablet.png"><img src="images/editor-tablet.png" width="67%" alt="Preview radial blur on a colorful flower in the Tablet layout"></a>
+  <a href="images/editor-phone.png"><img src="images/editor-phone.png" width="24%" alt="Poster with previews of adjacent carousel pages in the Phone layout"></a>
+  <a href="images/editor-tablet.png"><img src="images/editor-tablet.png" width="67%" alt="Editing a vector corner with the layer panel open in the Tablet layout"></a>
 </p>
 
-**One project, three layouts.** Resize text directly on the canvas, preview a radial blur or shape individual vector corners. Switch between Phone, Tablet and [Desktop](images/editor-desktop.png) on Android. Save layers in <code>.horus</code> or work with PSD and SVG files.
+**One project, three layouts.** Line up a carousel across pages, edit text on the canvas and shape individual vector corners. Switch between Phone, Tablet and [Desktop](images/editor-desktop.png) on Android. Save your layers in <code>.horus</code> or work with PSD and SVG files.
 
 ## Addons
 
@@ -30,10 +30,12 @@
 </p>
 <p align="center"><a href="https://github.com/LuanCF4/Horus-Cromo">Cromo</a> · <a href="https://github.com/LuanCF4/Horus-Dobra">Dobra</a> · <a href="https://github.com/LuanCF4/Horus-Reticula">Retícula</a> · <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT">Fósforo CRT</a></p>
 
-Choose a pack above to see examples and download it. Open **Settings → Addons → Install addon** and review its permissions.
+Open **Settings → Addons → [Addon store](images/addon-store.png)** to browse featured packs and community projects. Check the author and permissions before installing. You can also open a GitHub repository link or install a local `.horusaddon` file.
 
 <details>
-<summary>Addon developer guides</summary>
+<summary>Publish an addon and get the developer guides</summary>
+
+Attach a `.horusaddon` file (up to 4 MiB) to the latest stable release of your public GitHub repository. Add the [horus-addon](https://github.com/topics/horus-addon) topic so the store can find it. The **Publish** tab helps you export your addon and opens GitHub in your browser.
 
 [English PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-EN.pdf) · [Português PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-PT-BR.pdf) · [Offline HTML](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons.html) · [Developer kit](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-Kit.zip)
 
@@ -41,25 +43,25 @@ Choose a pack above to see examples and download it. Open **Settings → Addons 
 
 ## Install
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.203/Horus-Design-1.0.7-beta.203.apk) and open it on Android. Choose your layout and theme on first launch.
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.204/Horus-Design-1.0.7-beta.204.apk) and open it on Android. Choose your layout and theme on first launch.
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
 
-If Android asks for permission, allow installs from the app you used to open the APK. You can turn that permission off afterward. The file browser may request access to folders on your device.
+If Android asks for permission, allow installs from the app you used to open the APK. You can turn that permission off afterward. The file browser may request access to folders on your device. The addon store contacts GitHub on demand. Editing remains available offline.
 
 Before updating, back up important projects as <code>.horus</code> files. Choose **Update** to keep local data. Uninstalling can erase your projects.
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.203 · build 203 |
+| GitHub release | 1.0.7-beta.204 · build 204 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 5,339,162 bytes |
+| File size | 5,394,815 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.203/Horus-Design-1.0.7-beta.203.apk.sha256)
+[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.204/Horus-Design-1.0.7-beta.204.apk.sha256)
 
 </details>
 
