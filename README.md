@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/LuanCF4/Horus-Lumen"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Lumen/814ae87cd65916ed599128bca6f79bef2176c6c5/images/bloom-4.png" width="23%" alt="Lúmen · Glow"></a>
-  <a href="https://github.com/LuanCF4/Horus-Iris-Color"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Iris-Color/cfe68857846e0491b56641760ab2714107e19c5b/images/wheels-1.png" width="23%" alt="Íris Color · Grading"></a>
+  <a href="https://github.com/LuanCF4/Horus-Iris-Color"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Iris-Color/6da26183942125c57a1eb4b84478e0384fd84a1b/images/wheels-1.png" width="23%" alt="Íris Color · Grading"></a>
   <a href="https://github.com/LuanCF4/Horus-Vitral"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Vitral/c23a14de49d2a6e4847017e7151b4d9f3596594e/images/vitrail-3.png" width="23%" alt="Vitral · Fluted glass"></a>
   <a href="https://github.com/LuanCF4/Horus-Buril"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Buril/9e98142321348aaecdc82cdafe3e6e805d744e3a/images/etch-1.png" width="23%" alt="Buril · Engraving"></a>
 </p>
