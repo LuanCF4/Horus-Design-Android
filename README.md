@@ -14,11 +14,13 @@
 <a id="new"></a><a id="gallery"></a>
 
 <p align="center">
-  <a href="images/editor-phone.png"><img src="images/editor-phone.png" width="24%" alt="Poster with previews of adjacent carousel pages in the Phone layout"></a>
+  <a href="images/editor-phone.png"><img src="images/editor-phone.png" width="24%" alt="Painting a sunset with the two virtual mouse controls in the Phone layout"></a>
   <a href="images/editor-tablet.png"><img src="images/editor-tablet.png" width="67%" alt="Editing a vector corner with the layer panel open in the Tablet layout"></a>
 </p>
 
-**One project, three layouts.** Line up a carousel across pages, edit text on the canvas and shape individual vector corners. Switch between Phone, Tablet and [Desktop](images/editor-desktop.png) on Android. Save your layers in <code>.horus</code> or work with PSD and SVG files.
+**One project, three layouts.** Paint with two thumbs on your phone, adjust vector corners on a tablet or [pin the color wheel beside your canvas](images/editor-desktop.png) in the Desktop layout on Android. Edit text on the canvas, mask a group of layers and save your editable project as <code>.horus</code>.
+
+Open layered PSDs, SVG artwork, PDFs and PDF-compatible AI files. Use Camera Raw to adjust a photo, then combine effects with Smart FX.
 
 ## Addons
 
@@ -38,12 +40,12 @@
 </p>
 <p align="center"><a href="https://github.com/LuanCF4/Horus-Lumen">Lúmen</a> · <a href="https://github.com/LuanCF4/Horus-Iris-Color">Íris Color</a> · <a href="https://github.com/LuanCF4/Horus-Vitral">Vitral</a> · <a href="https://github.com/LuanCF4/Horus-Buril">Buril</a></p>
 
-Open **Settings → Addons → [Addon store](images/addon-store.png)** to browse featured packs and community projects. Check the author and permissions before installing. You can also open a GitHub repository link or install a local `.horusaddon` file.
+Choose a pack above and download its `.horusaddon` file from the author’s releases. In Hórus, open **Settings → Addons → Install addon**, select the file and review its permissions.
 
 <details>
-<summary>Publish an addon and get the developer guides</summary>
+<summary>Build your own addon</summary>
 
-Attach a `.horusaddon` file (up to 4 MiB) to the latest stable release of your public GitHub repository. Add the [horus-addon](https://github.com/topics/horus-addon) topic so the store can find it. The **Publish** tab helps you export your addon and opens GitHub in your browser.
+Use the guides to define the controls, preview and permissions. Share the finished `.horusaddon` file from your own repository.
 
 [English PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-EN.pdf) · [Português PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-PT-BR.pdf) · [Offline HTML](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons.html) · [Developer kit](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-Kit.zip)
 
@@ -56,9 +58,9 @@ Attach a `.horusaddon` file (up to 4 MiB) to the latest stable release of your p
 <details>
 <summary><strong>Installation and download verification</strong></summary>
 
-If Android asks for permission, allow installs from the app you used to open the APK. You can turn that permission off afterward. The file browser may request access to folders on your device. The addon store contacts GitHub on demand. Editing remains available offline.
+If Android asks for permission, allow installs from the app you used to open the APK. You can turn that permission off afterward. The file browser may request access to folders on your device. Editing and local addon installation work offline.
 
-Before updating, back up important projects as <code>.horus</code> files. Choose **Update** to keep local data. Uninstalling can erase your projects.
+Before updating, back up important projects as <code>.horus</code> files. Choose **Update** to keep local data. Keep the original if you need to work in an older build, which may not recognize new project features.
 
 | Item | Details |
 | --- | --- |
