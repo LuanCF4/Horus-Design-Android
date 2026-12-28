@@ -14,11 +14,11 @@
 <a id="new"></a><a id="gallery"></a>
 
 <p align="center">
-  <a href="images/editor-phone.png"><img src="images/editor-phone.png" width="24%" alt="Painting a sunset with the two virtual mouse controls in the Phone layout"></a>
-  <a href="images/editor-tablet.png"><img src="images/editor-tablet.png" width="67%" alt="Editing a vector corner with the layer panel open in the Tablet layout"></a>
+  <a href="images/editor-phone.png"><img src="images/editor-phone.png" width="24%" alt="Sunset painting with a floating layer group in the Phone layout"></a>
+  <a href="images/editor-tablet.png"><img src="images/editor-tablet.png" width="67%" alt="Selecting the pink petals in a layered vector illustration on a tablet"></a>
 </p>
 
-**One project, three layouts.** Paint with two thumbs on your phone, adjust vector corners on a tablet or [pin the color wheel beside your canvas](images/editor-desktop.png) in the Desktop layout on Android. Edit text on the canvas, mask a group of layers and save your editable project as <code>.horus</code>.
+**One project, three layouts.** Paint on your phone, refine a shape on your tablet or [edit colors beside your layers](images/editor-desktop.png) in the Desktop layout on Android. Edit text on the canvas, mask a group of layers and save your editable project as <code>.horus</code>.
 
 Open layered PSDs, SVG artwork, PDFs and PDF-compatible AI files. Use Camera Raw to adjust a photo, then combine effects with Smart FX.
 
