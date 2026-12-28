@@ -5,9 +5,9 @@
 <p align="center"><strong>Edit photos, paint and draw with vectors in one layered project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.204/Horus-Design-1.0.7-beta.204.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.205/Horus-Design-1.0.7-beta.205.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Public beta · Android 10+ · 5.39 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.204">What’s new</a></p>
+<p align="center">Public beta · Android 10+ · 5.70 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.205">What’s new</a></p>
 
 <p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install</a></p>
 
@@ -53,7 +53,7 @@ Use the guides to define the controls, preview and permissions. Share the finish
 
 ## Install
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.204/Horus-Design-1.0.7-beta.204.apk) and open it on Android. Choose your layout and theme on first launch.
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.205/Horus-Design-1.0.7-beta.205.apk) and open it on Android. Choose your layout and theme on first launch.
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
@@ -64,14 +64,14 @@ Before updating, back up important projects as <code>.horus</code> files. Choose
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.204 · build 204 |
+| GitHub release | 1.0.7-beta.205 · build 205 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 5,394,815 bytes |
+| File size | 5,698,584 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.204/Horus-Design-1.0.7-beta.204.apk.sha256)
+[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.205/Horus-Design-1.0.7-beta.205.apk.sha256)
 
 </details>
 
