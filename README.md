@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.206/Horus-Design-1.0.7-beta.206.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Public beta · Android 10+ · 5.71 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.206">What’s new</a></p>
+<p align="center">Beta · Android 10+ · 5.71 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.206">What’s&nbsp;new</a></p>
 
 <p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install</a></p>
 
