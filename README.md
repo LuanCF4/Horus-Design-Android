@@ -5,9 +5,9 @@
 <p align="center"><strong>Edit photos, paint and draw with vectors in one layered project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.206/Horus-Design-1.0.7-beta.206.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Design-1.0.7-beta.209.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Beta · Android 10+ · 5.71 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.206">What’s&nbsp;new</a></p>
+<p align="center">Beta · Android 10+ · 5.81 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.209">What’s&nbsp;new</a></p>
 
 <p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install</a></p>
 
@@ -24,28 +24,44 @@ Open layered PSDs, SVG artwork, PDFs and PDF-compatible AI files. Use Camera Raw
 
 ## Addons
 
-<p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Cromo"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Cromo/3ffaf95e82a1f672138df0352e3e64dcd0873481/images/examples/photo-10.png" width="23%" alt="Cromo · Liquid metal"></a>
-  <a href="https://github.com/LuanCF4/Horus-Dobra"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Dobra/f88d4a5ca93ff5b9cd35f1112c907b440ea838bf/images/examples/photo-06.png" width="23%" alt="Dobra · Displacement"></a>
-  <a href="https://github.com/LuanCF4/Horus-Reticula"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Reticula/b355406a071c25eec53d7225749940c926b6759a/images/examples/poster-06.png" width="23%" alt="Retícula · Dithering"></a>
-  <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Fosforo-CRT/c5911fcd25cb5c357ad205e19d4efef096947a32/images/examples/poster-21.png" width="23%" alt="Fósforo CRT · CRT contours"></a>
-</p>
-<p align="center"><a href="https://github.com/LuanCF4/Horus-Cromo">Cromo</a> · <a href="https://github.com/LuanCF4/Horus-Dobra">Dobra</a> · <a href="https://github.com/LuanCF4/Horus-Reticula">Retícula</a> · <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT">Fósforo CRT</a></p>
+Open any preview for a full gallery and download. Install the <code>.horusaddon</code> file in **Settings → Addons → Install addon**. Review the permissions for each pack.
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Lumen"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Lumen/814ae87cd65916ed599128bca6f79bef2176c6c5/images/bloom-4.png" width="23%" alt="Lúmen · Glow"></a>
-  <a href="https://github.com/LuanCF4/Horus-Iris-Color"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Iris-Color/6da26183942125c57a1eb4b84478e0384fd84a1b/images/wheels-1.png" width="23%" alt="Íris Color · Grading"></a>
-  <a href="https://github.com/LuanCF4/Horus-Vitral"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Vitral/c23a14de49d2a6e4847017e7151b4d9f3596594e/images/vitrail-3.png" width="23%" alt="Vitral · Fluted glass"></a>
-  <a href="https://github.com/LuanCF4/Horus-Buril"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Buril/9e98142321348aaecdc82cdafe3e6e805d744e3a/images/etch-1.png" width="23%" alt="Buril · Engraving"></a>
+  <a href="https://github.com/LuanCF4/Horus-Paper-Lift"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Paper-Lift/70319de2e0a8b868c5e991ad810953047bb1fb7e/images/peel.png" width="31%" alt="Paper Lift · Peel back a poster corner"></a>
+  <a href="https://github.com/LuanCF4/Horus-Trace-Flow"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Trace-Flow/a846f0b96f4db2dcc378a112dc51054c2ab2ec09/images/look-02.png" width="31%" alt="Trace Flow · Circuit traces"></a>
+  <a href="https://github.com/LuanCF4/Horus-Flare-Rush"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Flare-Rush/4216bd6ec511788140c17ea72fe56af8d56954af/images/look-01.png" width="31%" alt="Flare Rush · Neon skyline"></a>
 </p>
-<p align="center"><a href="https://github.com/LuanCF4/Horus-Lumen">Lúmen</a> · <a href="https://github.com/LuanCF4/Horus-Iris-Color">Íris Color</a> · <a href="https://github.com/LuanCF4/Horus-Vitral">Vitral</a> · <a href="https://github.com/LuanCF4/Horus-Buril">Buril</a></p>
+<p align="center"><a href="https://github.com/LuanCF4/Horus-Paper-Lift">Paper&nbsp;Lift</a> · <a href="https://github.com/LuanCF4/Horus-Trace-Flow">Trace&nbsp;Flow</a> · <a href="https://github.com/LuanCF4/Horus-Flare-Rush">Flare&nbsp;Rush</a></p>
 
-Choose a pack above and download its `.horusaddon` file from the author’s releases. In Hórus, open **Settings → Addons → Install addon**, select the file and review its permissions.
+<p align="center">
+  <a href="https://github.com/LuanCF4/Horus-Ink-Shift"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Ink-Shift/7c95e0bae7a534e54a2f9aa003d3ee2599cef869/images/look-02.png" width="31%" alt="Ink Shift · Three-color print"></a>
+  <a href="https://github.com/LuanCF4/Horus-Shape-Shuffle"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Shape-Shuffle/5c0f082b7e3ade8b100404e857b21fe128eb97e8/images/look-06.png" width="31%" alt="Shape Shuffle · Wayfinding symbols"></a>
+  <a href="https://github.com/LuanCF4/Horus-Mist-Forge"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Mist-Forge/6cc90517ce59578d4502ae9575b9d183eb239f64/images/look-02.png" width="31%" alt="Mist Forge · Velvet airbrush"></a>
+</p>
+<p align="center"><a href="https://github.com/LuanCF4/Horus-Ink-Shift">Ink&nbsp;Shift</a> · <a href="https://github.com/LuanCF4/Horus-Shape-Shuffle">Shape&nbsp;Shuffle</a> · <a href="https://github.com/LuanCF4/Horus-Mist-Forge">Mist&nbsp;Forge</a></p>
+
+<p align="center">
+  <a href="https://github.com/LuanCF4/Horus-Cromo"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Cromo/035c649315ec0354dcbfb9b982e182ce8b75b0e8/images/examples/photo-10.png" width="23%" alt="Chrome Flux · Liquid metal"></a>
+  <a href="https://github.com/LuanCF4/Horus-Dobra"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Dobra/b136c01b1fca0b4ac28cfc9cb987cd4dc5702dd6/images/examples/photo-06.png" width="23%" alt="Warp Field · Displacement"></a>
+  <a href="https://github.com/LuanCF4/Horus-Reticula"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Reticula/c612c7fb525a190bfb41688714e44e1bafa53e59/images/examples/poster-06.png" width="23%" alt="Dot Crush · Dithering"></a>
+  <a href="https://github.com/LuanCF4/Horus-Fosforo-CRT"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Fosforo-CRT/c81e20fd3fee1caedd86845e51f4541481476a5b/images/examples/poster-21.png" width="23%" alt="Signal Surge CRT · CRT contours"></a>
+</p>
+<p align="center"><a href="https://github.com/LuanCF4/Horus-Cromo">Chrome&nbsp;Flux</a>&nbsp;·&nbsp;<a href="https://github.com/LuanCF4/Horus-Dobra">Warp&nbsp;Field</a> &emsp; <a href="https://github.com/LuanCF4/Horus-Reticula">Dot&nbsp;Crush</a>&nbsp;·&nbsp;<a href="https://github.com/LuanCF4/Horus-Fosforo-CRT">Signal&nbsp;Surge&nbsp;CRT</a></p>
+
+<p align="center">
+  <a href="https://github.com/LuanCF4/Horus-Lumen"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Lumen/79d4d85f7c9f8fa5615dd9e7e6f7145a3e76d9c3/images/bloom-4.png" width="23%" alt="Bloom Burst · Glow"></a>
+  <a href="https://github.com/LuanCF4/Horus-Iris-Color"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Iris-Color/141fa2bb20fd856ab02d4880efef715f65ab92f7/images/wheels-1.png" width="23%" alt="Chroma Drive · Grading"></a>
+  <a href="https://github.com/LuanCF4/Horus-Vitral"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Vitral/8ab69e40761a1503828e3b954dde43e8345619dc/images/vitrail-3.png" width="23%" alt="Glass Drift · Fluted glass"></a>
+  <a href="https://github.com/LuanCF4/Horus-Buril"><img src="https://raw.githubusercontent.com/LuanCF4/Horus-Buril/c719b0ae13bf3610c0453cdeee6cde21ebd05989/images/etch-1.png" width="23%" alt="Etch Pulse · Engraving"></a>
+</p>
+<p align="center"><a href="https://github.com/LuanCF4/Horus-Lumen">Bloom&nbsp;Burst</a>&nbsp;·&nbsp;<a href="https://github.com/LuanCF4/Horus-Iris-Color">Chroma&nbsp;Drive</a> &emsp; <a href="https://github.com/LuanCF4/Horus-Vitral">Glass&nbsp;Drift</a>&nbsp;·&nbsp;<a href="https://github.com/LuanCF4/Horus-Buril">Etch&nbsp;Pulse</a></p>
 
 <details>
-<summary>Build your own addon</summary>
+<summary>Developer examples and guides</summary>
 
-Use the guides to define the controls, preview and permissions. Share the finished `.horusaddon` file from your own repository.
+[**Download the three example addons**](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Addon-Examples.zip) · [Verify ZIP](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Addon-Examples.zip.sha256)
+
+Extract the ZIP first. Polar Spark FX shows custom filter groups, Northern Glow combines tools and materials, and Prism Drift uses gestures to reshape pixels and draw vectors. The archive includes English and Portuguese instructions.
 
 [English PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-EN.pdf) · [Português PDF](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-PT-BR.pdf) · [Offline HTML](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons.html) · [Developer kit](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.200/Horus-Addons-Kit.zip)
 
@@ -53,7 +69,7 @@ Use the guides to define the controls, preview and permissions. Share the finish
 
 ## Install
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.206/Horus-Design-1.0.7-beta.206.apk) and open it on Android. Choose your layout and theme on first launch.
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Design-1.0.7-beta.209.apk) and open it on Android. Choose your layout and theme on first launch.
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
@@ -64,14 +80,14 @@ Before updating, back up important projects as <code>.horus</code> files. Choose
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.206 · build 206 |
+| GitHub release | 1.0.7-beta.209 · build 209 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 5,714,948 bytes |
+| File size | 5,813,252 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.206/Horus-Design-1.0.7-beta.206.apk.sha256)
+[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Design-1.0.7-beta.209.apk.sha256)
 
 </details>
 
