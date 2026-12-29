@@ -5,9 +5,9 @@
 <p align="center"><strong>Edit photos, paint and draw with vectors in one layered project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Design-1.0.7-beta.209.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.210/Horus-Design-1.0.7-beta.210.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Beta · Android 10+ · 5.81 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.209">What’s&nbsp;new</a></p>
+<p align="center">Beta · Android 10+ · 6.50 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.210">What’s&nbsp;new</a></p>
 
 <p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install</a></p>
 
@@ -15,12 +15,12 @@
 
 <p align="center">
   <a href="images/editor-phone.png"><img src="images/editor-phone.png" width="24%" alt="Sunset painting with a floating layer group in the Phone layout"></a>
-  <a href="images/editor-tablet.png"><img src="images/editor-tablet.png" width="67%" alt="Selecting the pink petals in a layered vector illustration on a tablet"></a>
+  <a href="images/editor-tablet.png"><img src="images/editor-tablet.png" width="67%" alt="Picking a fill for vector petals with the color wheel on a tablet"></a>
 </p>
 
-**One project, three layouts.** Paint on your phone, refine a shape on your tablet or [edit colors beside your layers](images/editor-desktop.png) in the Desktop layout on Android. Edit text on the canvas, mask a group of layers and save your editable project as <code>.horus</code>.
+**One project, three layouts.** Paint on your phone, refine a shape on your tablet or [preview a metal finish on your artwork](images/editor-desktop.png) in the Desktop layout on Android. Edit text on the canvas, mask a group of layers and save your editable project as <code>.horus</code>.
 
-Open layered PSDs, SVG artwork, PDFs and PDF-compatible AI files. Use Camera Raw to adjust a photo, then combine effects with Smart FX.
+Open layered PSDs, SVG artwork, PDFs and PDF-compatible AI files. Use Camera Raw to adjust a photo, combine effects with Smart FX or import a Photoshop style library (<code>.asl</code>). The built-in Forge collection adds textured metal to editable type and shapes.
 
 ## Addons
 
@@ -69,7 +69,7 @@ Extract the ZIP first. Polar Spark FX shows custom filter groups, Northern Glow 
 
 ## Install
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Design-1.0.7-beta.209.apk) and open it on Android. Choose your layout and theme on first launch.
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.210/Horus-Design-1.0.7-beta.210.apk) and open it on Android. Choose your layout and theme on first launch.
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
@@ -80,14 +80,14 @@ Before updating, back up important projects as <code>.horus</code> files. Choose
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.209 · build 209 |
+| GitHub release | 1.0.7-beta.210 · build 210 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.lume.editor` |
-| File size | 5,813,252 bytes |
+| File size | 6,501,490 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.209/Horus-Design-1.0.7-beta.209.apk.sha256)
+[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.210/Horus-Design-1.0.7-beta.210.apk.sha256)
 
 </details>
 
