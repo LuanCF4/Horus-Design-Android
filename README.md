@@ -5,11 +5,11 @@
 <p align="center"><strong>Edit photos, paint and draw with vectors in one layered project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.210/Horus-Design-1.0.7-beta.210.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.211/Horus-Design-1.0.7-beta.211.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Beta · Android 10+ · 6.50 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.210">What’s&nbsp;new</a></p>
+<p align="center">Beta · Android 10+ · 6.52 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.211">What’s&nbsp;new</a></p>
 
-<p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install</a></p>
+<p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install or move from build 210</a></p>
 
 <a id="new"></a><a id="gallery"></a>
 
@@ -69,25 +69,30 @@ Extract the ZIP first. Polar Spark FX shows custom filter groups, Northern Glow 
 
 ## Install
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.210/Horus-Design-1.0.7-beta.210.apk) and open it on Android. Choose your layout and theme on first launch.
+**Moving from build 210 or earlier?** Android installs build 211 alongside your previous beta. Keep the old app until you’ve checked your projects in the new one.
+
+1. In the old app, open each project’s menu and choose **Share (.horus)**. Save a copy outside the app.
+2. In build 211, choose **Open file** and check the pages, layers and fonts. Reinstall your addons and set your preferences again. Local history stays in the old installation.
+
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.211/Horus-Design-1.0.7-beta.211.apk) and open it on Android. Choose your layout and theme on first launch.
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
 
 If Android asks for permission, allow installs from the app you used to open the APK. You can turn that permission off afterward. The file browser may request access to folders on your device. Editing and local addon installation work offline.
 
-Before updating, back up important projects as <code>.horus</code> files. Choose **Update** to keep local data. Keep the original if you need to work in an older build, which may not recognize new project features.
+For future betas, go to **Settings → Updates**. You can check manually, enable daily checks or limit downloads to Wi-Fi. Hórus uses the network to check and download updates from GitHub. It verifies the APK before asking Android to open the installer. You decide whether to install it. Keep backups of your <code>.horus</code> files.
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.210 · build 210 |
+| GitHub release | 1.0.7-beta.211 · build 211 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
-| Android package | `studio.lume.editor` |
-| File size | 6,501,490 bytes |
+| Android package | `studio.horus.design.beta` |
+| File size | 6,521,302 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.210/Horus-Design-1.0.7-beta.210.apk.sha256)
+[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.211/Horus-Design-1.0.7-beta.211.apk.sha256)
 
 </details>
 
