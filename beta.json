@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "package": "studio.horus.design.beta",
+  "versionCode": 211,
+  "versionName": "1.0.7-beta.211",
+  "bytes": 6521302,
+  "sha256": "41eda58e24617e1db9e6efc75a62b9337846db72527f45bd30695be3b072d8ac",
+  "notes": {
+    "en": "Adjust the spacing between editor bars. Settings tabs now adapt to the window width. New update settings, optional Wi-Fi downloads and verified beta packages. Use Open file to import .horus projects shared from the previous beta.",
+    "pt-BR": "As barras do editor têm espaçamento ajustável e as abas de Configurações se adaptam à janela. Nova aba de atualizações, opção de baixar só por Wi-Fi e verificação dos pacotes da beta. Use Abrir arquivo para importar os projetos .horus compartilhados pela beta anterior.",
+    "es": "Ajusta el espacio entre las barras del editor. Las pestañas de configuración se adaptan al ancho de la ventana. Nueva pestaña de actualizaciones, descargas opcionales por Wi-Fi y verificación de paquetes. Usa Abrir archivo para importar proyectos .horus de la beta anterior.",
+    "fr": "Réglez l’espace entre les barres de l’éditeur. Les onglets des paramètres s’adaptent à la largeur de la fenêtre. Nouvel onglet de mise à jour, téléchargement en Wi-Fi uniquement au choix et vérification des fichiers. Ouvrez les projets .horus partagés depuis la bêta précédente.",
+    "de": "Der Abstand zwischen den Werkzeugleisten ist einstellbar. Die Tabs in den Einstellungen passen sich der Fensterbreite an. Neue Update-Einstellungen, optionale WLAN-Downloads und geprüfte Beta-Pakete. Öffne geteilte .horus-Dateien aus der vorherigen Beta über Datei öffnen.",
+    "zh-Hans": "可调整编辑器工具栏间距。设置选项卡会适应窗口宽度。新增更新选项卡、仅通过 Wi-Fi 下载选项和测试版安装包验证。使用“打开文件”导入旧测试版分享的 .horus 项目。",
+    "ja": "エディターのバーの間隔を調整できます。設定タブがウィンドウの幅に合わせて表示されます。アップデート設定、Wi-Fi 限定ダウンロード、ベータ版パッケージの検証を追加しました。旧版で共有した .horus プロジェクトは「ファイルを開く」から読み込めます。"
+  }
+}
