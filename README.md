@@ -5,11 +5,11 @@
 <p align="center"><strong>Edit photos, paint and draw with vectors in one layered project.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.211/Horus-Design-1.0.7-beta.211.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
+  <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.212/Horus-Design-1.0.7-beta.212.apk"><img src="images/download.svg" width="280" alt="Download Hórus Design for Android · Beta APK"></a>
 </p>
-<p align="center">Beta · Android 10+ · 6.52 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.211">What’s&nbsp;new</a></p>
+<p align="center">Beta · Android 10+ · 6.76 MB · <a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.212">What’s&nbsp;new</a></p>
 
-<p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install or move from build 210</a></p>
+<p align="center"><a href="#gallery">Editor</a> · <a href="#addons">Addons</a> · <a href="#install">Install or update</a></p>
 
 <a id="new"></a><a id="gallery"></a>
 
@@ -21,6 +21,8 @@
 **One project, three layouts.** Paint on your phone, refine a shape on your tablet or [preview a metal finish on your artwork](images/editor-desktop.png) in the Desktop layout on Android. Edit text on the canvas, mask a group of layers and save your editable project as <code>.horus</code>.
 
 Open layered PSDs, SVG artwork, PDFs and PDF-compatible AI files. Use Camera Raw to adjust a photo, combine effects with Smart FX or import a Photoshop style library (<code>.asl</code>). The built-in Forge collection adds textured metal to editable type and shapes.
+
+**Replay your process.** Hórus records visual steps for each page as you edit. Open [**Speed Art**](images/speed-art.png) from a recent project to watch it take shape. Export an MP4 or keep transparency with animated PNG.
 
 ## Addons
 
@@ -69,12 +71,14 @@ Extract the ZIP first. Polar Spark FX shows custom filter groups, Northern Glow 
 
 ## Install
 
-**Moving from build 210 or earlier?** Android installs build 211 alongside your previous beta. Keep the old app until you’ve checked your projects in the new one.
+**Already using build 211?** Open **Settings → Updates** or install the APK over your existing copy. Back up important projects first.
+
+**Moving from build 210 or earlier?** Android installs this beta alongside your previous version. Keep the old app until you’ve checked your projects in the new one.
 
 1. In the old app, open each project’s menu and choose **Share (.horus)**. Save a copy outside the app.
-2. In build 211, choose **Open file** and check the pages, layers and fonts. Reinstall your addons and set your preferences again. Local history stays in the old installation.
+2. In the new beta, choose **Open file** and check the pages, layers and fonts. Reinstall your addons and set your preferences again. Local history stays in the old installation.
 
-[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.211/Horus-Design-1.0.7-beta.211.apk) and open it on Android. Choose your layout and theme on first launch.
+[Download the APK](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.212/Horus-Design-1.0.7-beta.212.apk) and open it on Android. Choose your layout and theme on first launch.
 
 <details>
 <summary><strong>Installation and download verification</strong></summary>
@@ -85,14 +89,14 @@ For future betas, go to **Settings → Updates**. You can check manually, enable
 
 | Item | Details |
 | --- | --- |
-| GitHub release | 1.0.7-beta.211 · build 211 |
+| GitHub release | 1.0.7-beta.212 · build 212 |
 | System | Android 10 or later |
 | Architectures | ARM 32-bit, ARM 64-bit, x86 and x86_64 |
 | Android package | `studio.horus.design.beta` |
-| File size | 6,521,302 bytes |
+| File size | 6,757,278 bytes |
 | Languages | English, Spanish, Portuguese, Simplified Chinese, Japanese, German and French |
 
-[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.211/Horus-Design-1.0.7-beta.211.apk.sha256)
+[Download the SHA-256 checksum](https://github.com/LuanCF4/Horus-Design-Android/releases/download/v1.0.7-beta.212/Horus-Design-1.0.7-beta.212.apk.sha256)
 
 </details>
 
